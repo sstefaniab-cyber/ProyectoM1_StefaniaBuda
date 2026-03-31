@@ -1,0 +1,485 @@
+alias,title,id,name,rating,review_count,price,distance,coordinates_latitude,coordinates_longitude,location_address1,categoria_precio
+italian,Italian,VOPdG8llLPaga9iJxXcMuQ,The Pink Door,4.4,7922,$$$,1766.3539820988492,47.61028,-122.3425,1919 Post Alley,Costoso
+wine_bars,Wine Bars,VOPdG8llLPaga9iJxXcMuQ,The Pink Door,4.4,7922,$$$,1766.3539820988492,47.61028,-122.3425,1919 Post Alley,Costoso
+pastashops,Pasta Shops,VOPdG8llLPaga9iJxXcMuQ,The Pink Door,4.4,7922,$$$,1766.3539820988492,47.61028,-122.3425,1919 Post Alley,Costoso
+newamerican,New American,Lw7NmZ3j-WEye97ywEmkXQ,Von's 1000 Spirits,4.5,3932,$$,2118.559315070285,47.606565,-122.338337,1225 1st Ave,Moderado
+burgers,Burgers,Lw7NmZ3j-WEye97ywEmkXQ,Von's 1000 Spirits,4.5,3932,$$,2118.559315070285,47.606565,-122.338337,1225 1st Ave,Moderado
+pubs,Pubs,Lw7NmZ3j-WEye97ywEmkXQ,Von's 1000 Spirits,4.5,3932,$$,2118.559315070285,47.606565,-122.338337,1225 1st Ave,Moderado
+korean,Korean,f9cpxpxn6xN_c3ZnXdeqUA,Paju,4.5,415,$$,302.62197332182035,47.62383,-122.33866807404584,513 Westlake Ave N,Moderado
+newamerican,New American,YhWzCrNLz2bb4LDi7stPjQ,Six Seven Restaurant,4.1,1411,$$$,1927.4086403341153,47.61238,-122.352218,2411 Alaskan Way,Costoso
+seafood,Seafood,YhWzCrNLz2bb4LDi7stPjQ,Six Seven Restaurant,4.1,1411,$$$,1927.4086403341153,47.61238,-122.352218,2411 Alaskan Way,Costoso
+cocktailbars,Cocktail Bars,YhWzCrNLz2bb4LDi7stPjQ,Six Seven Restaurant,4.1,1411,$$$,1927.4086403341153,47.61238,-122.352218,2411 Alaskan Way,Costoso
+seafood,Seafood,UzaMrsDMM7xmxtWLPTrmKw,Shaker + Spear,4.4,1231,$$,1581.6172633743972,47.61203,-122.34165,2000 2nd Ave,Moderado
+newamerican,New American,UzaMrsDMM7xmxtWLPTrmKw,Shaker + Spear,4.4,1231,$$,1581.6172633743972,47.61203,-122.34165,2000 2nd Ave,Moderado
+breakfast_brunch,Breakfast & Brunch,UzaMrsDMM7xmxtWLPTrmKw,Shaker + Spear,4.4,1231,$$,1581.6172633743972,47.61203,-122.34165,2000 2nd Ave,Moderado
+noodles,Noodles,UzL8_jvtznfsFDprG-O1UA,Biang Biang Noodles,4.4,1683,$$,1548.1129681479067,47.613937,-122.324239,601 E Pike St,Moderado
+szechuan,Szechuan,UzL8_jvtznfsFDprG-O1UA,Biang Biang Noodles,4.4,1683,$$,1548.1129681479067,47.613937,-122.324239,601 E Pike St,Moderado
+lebanese,Lebanese,m7hqwHm3y-afNBsrPfHwww,Tanoor,4.5,367,$$,553.8551820002119,47.626933,-122.342599,803 Dexter Ave N,Moderado
+mediterranean,Mediterranean,m7hqwHm3y-afNBsrPfHwww,Tanoor,4.5,367,$$,553.8551820002119,47.626933,-122.342599,803 Dexter Ave N,Moderado
+halal,Halal,m7hqwHm3y-afNBsrPfHwww,Tanoor,4.5,367,$$,553.8551820002119,47.626933,-122.342599,803 Dexter Ave N,Moderado
+brewpubs,Brewpubs,x8BFKHu7ajvXLOA0_33bbg,Old Stove Brewing - Pike Place,4.3,1431,$$,1861.3531677232115,47.60947174117716,-122.34255894939054,1901 Western Ave,Moderado
+seafood,Seafood,x8BFKHu7ajvXLOA0_33bbg,Old Stove Brewing - Pike Place,4.3,1431,$$,1861.3531677232115,47.60947174117716,-122.34255894939054,1901 Western Ave,Moderado
+burgers,Burgers,x8BFKHu7ajvXLOA0_33bbg,Old Stove Brewing - Pike Place,4.3,1431,$$,1861.3531677232115,47.60947174117716,-122.34255894939054,1901 Western Ave,Moderado
+asianfusion,Asian Fusion,h1Q0Wkx5TUUZeVjJrXTwmQ,Chan Seattle,4.3,1183,$$$,1381.401499266452,47.613173,-122.333653,724 Pine St,Costoso
+korean,Korean,h1Q0Wkx5TUUZeVjJrXTwmQ,Chan Seattle,4.3,1183,$$$,1381.401499266452,47.613173,-122.333653,724 Pine St,Costoso
+cocktailbars,Cocktail Bars,h1Q0Wkx5TUUZeVjJrXTwmQ,Chan Seattle,4.3,1183,$$$,1381.401499266452,47.613173,-122.333653,724 Pine St,Costoso
+mexican,Mexican,j2maiRNh_ErcsvPBiZCkqw,Asadero Ballard,4.4,1531,$$,5804.244999503019,47.66687,-122.38282,5405 Leary Ave NW,Moderado
+steak,Steakhouses,j2maiRNh_ErcsvPBiZCkqw,Asadero Ballard,4.4,1531,$$,5804.244999503019,47.66687,-122.38282,5405 Leary Ave NW,Moderado
+japanese,Japanese,Cww8Q7tpjkikNXKijj5Q-w,Kobuta And Ookami,4.3,643,$$,1835.8370848879138,47.61923348288192,-122.3128562,121 15th Ave E,Moderado
+newamerican,New American,ps9ZlLoLYTfK87IjW9REfg,Radiator Whiskey,4.4,1490,$$,1875.4886526547605,47.60900286338659,-122.34055986059474,94 Pike St,Moderado
+cocktailbars,Cocktail Bars,ps9ZlLoLYTfK87IjW9REfg,Radiator Whiskey,4.4,1490,$$,1875.4886526547605,47.60900286338659,-122.34055986059474,94 Pike St,Moderado
+comfortfood,Comfort Food,ps9ZlLoLYTfK87IjW9REfg,Radiator Whiskey,4.4,1490,$$,1875.4886526547605,47.60900286338659,-122.34055986059474,94 Pike St,Moderado
+arabian,Arabic,-si1983MBujM26xzKPCc-g,Mr Maqluba,4.9,8,$$,7414.989074091315,47.690898,-122.354979,8516 Greenwood Ave,Moderado
+mideastern,Middle Eastern,-si1983MBujM26xzKPCc-g,Mr Maqluba,4.9,8,$$,7414.989074091315,47.690898,-122.354979,8516 Greenwood Ave,Moderado
+mediterranean,Mediterranean,-si1983MBujM26xzKPCc-g,Mr Maqluba,4.9,8,$$,7414.989074091315,47.690898,-122.354979,8516 Greenwood Ave,Moderado
+bars,Bars,Aj1oSIHJwbteXYfYquzUOA,Bangrak Market,4.3,1862,$$,1494.1607250767297,47.614263,-122.346387,2319 2nd Ave,Moderado
+thai,Thai,Aj1oSIHJwbteXYfYquzUOA,Bangrak Market,4.3,1862,$$,1494.1607250767297,47.614263,-122.346387,2319 2nd Ave,Moderado
+tapasmallplates,Tapas/Small Plates,Aj1oSIHJwbteXYfYquzUOA,Bangrak Market,4.3,1862,$$,1494.1607250767297,47.614263,-122.346387,2319 2nd Ave,Moderado
+newamerican,New American,nwNof9-Z2KJyGl1yRf-5_A,The Ballard Cut,4.5,313,$$$,6089.990644543868,47.668504,-122.385847,2221 NW Market St,Costoso
+wine_bars,Wine Bars,nwNof9-Z2KJyGl1yRf-5_A,The Ballard Cut,4.5,313,$$$,6089.990644543868,47.668504,-122.385847,2221 NW Market St,Costoso
+whiskeybars,Whiskey Bars,nwNof9-Z2KJyGl1yRf-5_A,The Ballard Cut,4.5,313,$$$,6089.990644543868,47.668504,-122.385847,2221 NW Market St,Costoso
+soulfood,Soul Food,RaD16Kxg9kqZ2mHT599b5w,Wally's NW Soul,4.7,21,$$,3813.0252423497905,47.59946431263026,-122.3024387,2218 S Jackson St,Moderado
+comfortfood,Comfort Food,RaD16Kxg9kqZ2mHT599b5w,Wally's NW Soul,4.7,21,$$,3813.0252423497905,47.59946431263026,-122.3024387,2218 S Jackson St,Moderado
+italian,Italian,V6FGMbPTLXbIEvjUwtnrBg,Carmine's,4.3,34,$$,1680.3400800453742,47.61054,-122.33469,1420 5th Ave,Moderado
+seafood,Seafood,n6hB6mIctJQDn-DAH7MpGg,Duke's Seafood,4.0,1479,$$,603.2275435078299,47.6297280319326,-122.3304215,1111 Fairview Ave N,Moderado
+burgers,Burgers,n6hB6mIctJQDn-DAH7MpGg,Duke's Seafood,4.0,1479,$$,603.2275435078299,47.6297280319326,-122.3304215,1111 Fairview Ave N,Moderado
+fishnchips,Fish & Chips,n6hB6mIctJQDn-DAH7MpGg,Duke's Seafood,4.0,1479,$$,603.2275435078299,47.6297280319326,-122.3304215,1111 Fairview Ave N,Moderado
+seafood,Seafood,r2qcG59sAqqptnwL4aJGhg,Toulouse Petit Kitchen & Lounge,4.0,5430,$$,1622.1236953932112,47.624851,-122.357127,601 Queen Anne Ave N,Moderado
+steak,Steakhouses,r2qcG59sAqqptnwL4aJGhg,Toulouse Petit Kitchen & Lounge,4.0,5430,$$,1622.1236953932112,47.624851,-122.357127,601 Queen Anne Ave N,Moderado
+tradamerican,American,r2qcG59sAqqptnwL4aJGhg,Toulouse Petit Kitchen & Lounge,4.0,5430,$$,1622.1236953932112,47.624851,-122.357127,601 Queen Anne Ave N,Moderado
+malaysian,Malaysian,rXbU5HJx6mihqazytPTgXA,Kedai Makan,4.2,1559,$$,2041.7131555665142,47.615109,-122.313107,1449 E Pine St,Moderado
+noodles,Noodles,rXbU5HJx6mihqazytPTgXA,Kedai Makan,4.2,1559,$$,2041.7131555665142,47.615109,-122.313107,1449 E Pine St,Moderado
+bars,Bars,rXbU5HJx6mihqazytPTgXA,Kedai Makan,4.2,1559,$$,2041.7131555665142,47.615109,-122.313107,1449 E Pine St,Moderado
+newamerican,New American,orqdI_NDAdHuLNAMLhHrIg,re:public,3.8,719,$$,373.93648058138973,47.62289,-122.33876,429 Westlake Ave N,Moderado
+bars,Bars,orqdI_NDAdHuLNAMLhHrIg,re:public,3.8,719,$$,373.93648058138973,47.62289,-122.33876,429 Westlake Ave N,Moderado
+japacurry,Japanese Curry,HA50hLa68I39lC4a0zZt-g,Tsuki Shokudo,4.8,11,$$,1509.2161611690356,47.62438,-122.35563,537 1st Ave N,Moderado
+ramen,Ramen,HA50hLa68I39lC4a0zZt-g,Tsuki Shokudo,4.8,11,$$,1509.2161611690356,47.62438,-122.35563,537 1st Ave N,Moderado
+bars,Bars,HA50hLa68I39lC4a0zZt-g,Tsuki Shokudo,4.8,11,$$,1509.2161611690356,47.62438,-122.35563,537 1st Ave N,Moderado
+caribbean,Caribbean,Wk9f5Zpnu4T6Vzf6CF5iuA,Paseo,4.4,5658,$$,3831.8249683565464,47.65849,-122.35031,4225 Fremont Ave N,Moderado
+cuban,Cuban,Wk9f5Zpnu4T6Vzf6CF5iuA,Paseo,4.4,5658,$$,3831.8249683565464,47.65849,-122.35031,4225 Fremont Ave N,Moderado
+sandwiches,Sandwiches,Wk9f5Zpnu4T6Vzf6CF5iuA,Paseo,4.4,5658,$$,3831.8249683565464,47.65849,-122.35031,4225 Fremont Ave N,Moderado
+bars,Bars,XE0C4z-DByNlXZ2IUtouhA,Reckless Noodle House,4.4,539,$$,4011.896021310034,47.5991,-122.29906,2519 S Jackson St,Moderado
+noodles,Noodles,XE0C4z-DByNlXZ2IUtouhA,Reckless Noodle House,4.4,539,$$,4011.896021310034,47.5991,-122.29906,2519 S Jackson St,Moderado
+asianfusion,Asian Fusion,XE0C4z-DByNlXZ2IUtouhA,Reckless Noodle House,4.4,539,$$,4011.896021310034,47.5991,-122.29906,2519 S Jackson St,Moderado
+tradamerican,American,Je-RAH1RnAbY8uqBjJkloA,Ludi's Restaurant & Lounge,4.7,749,$$,1679.265801574995,47.61092,-122.34078,120 Stewart St,Moderado
+filipino,Filipino,Je-RAH1RnAbY8uqBjJkloA,Ludi's Restaurant & Lounge,4.7,749,$$,1679.265801574995,47.61092,-122.34078,120 Stewart St,Moderado
+breakfast_brunch,Breakfast & Brunch,Je-RAH1RnAbY8uqBjJkloA,Ludi's Restaurant & Lounge,4.7,749,$$,1679.265801574995,47.61092,-122.34078,120 Stewart St,Moderado
+taiwanese,Taiwanese,ZCtSkAulGzhWd1o0oWbYgQ,Din Tai Fung,4.2,2752,$$,1429.8742099521633,47.612664536651494,-122.33517604958296,600 Pine St,Moderado
+shanghainese,Shanghainese,ZCtSkAulGzhWd1o0oWbYgQ,Din Tai Fung,4.2,2752,$$,1429.8742099521633,47.612664536651494,-122.33517604958296,600 Pine St,Moderado
+dimsum,Dim Sum,ZCtSkAulGzhWd1o0oWbYgQ,Din Tai Fung,4.2,2752,$$,1429.8742099521633,47.612664536651494,-122.33517604958296,600 Pine St,Moderado
+spanish,Spanish,L6Djc7GP42ZZqzqNCSrvUw,La Loba,4.6,123,$$,824.1486463674232,47.61820086356319,-122.337221171793,2125 Terry Ave,Moderado
+mediterranean,Mediterranean,L6Djc7GP42ZZqzqNCSrvUw,La Loba,4.6,123,$$,824.1486463674232,47.61820086356319,-122.337221171793,2125 Terry Ave,Moderado
+cocktailbars,Cocktail Bars,L6Djc7GP42ZZqzqNCSrvUw,La Loba,4.6,123,$$,824.1486463674232,47.61820086356319,-122.337221171793,2125 Terry Ave,Moderado
+chickenshop,Chicken Shop,G21hgCoK2RZIV0oFXBpUCQ,Raising Cane's Chicken Fingers,3.9,18,$$,4292.655361699342,47.66115363577575,-122.31345494110296,4345 University Way NE,Moderado
+hotdogs,Fast Food,G21hgCoK2RZIV0oFXBpUCQ,Raising Cane's Chicken Fingers,3.9,18,$$,4292.655361699342,47.66115363577575,-122.31345494110296,4345 University Way NE,Moderado
+bars,Bars,CycF-FKea-x1jGukd4khyg,The White Swan Public House,3.8,475,$$,460.32201203201095,47.6288185119629,-122.331748962402,1001 Fairview Ave N,Moderado
+seafood,Seafood,CycF-FKea-x1jGukd4khyg,The White Swan Public House,3.8,475,$$,460.32201203201095,47.6288185119629,-122.331748962402,1001 Fairview Ave N,Moderado
+italian,Italian,OwOSuAvxoZpgS3KGkWr51w,How to Cook a Wolf,4.0,1199,$$$,2167.4953206181053,47.63872834121484,-122.35678043658346,2208 Queen Anne Ave N,Costoso
+tapasmallplates,Tapas/Small Plates,OwOSuAvxoZpgS3KGkWr51w,How to Cook a Wolf,4.0,1199,$$$,2167.4953206181053,47.63872834121484,-122.35678043658346,2208 Queen Anne Ave N,Costoso
+wine_bars,Wine Bars,OwOSuAvxoZpgS3KGkWr51w,How to Cook a Wolf,4.0,1199,$$$,2167.4953206181053,47.63872834121484,-122.35678043658346,2208 Queen Anne Ave N,Costoso
+mexican,Mexican,B9QnfF7SF5aYoph_ijDObQ,D' La Santa,4.6,538,$$,2085.34429436201,47.64123,-122.3202,2359 10th Ave E,Moderado
+steak,Steakhouses,B9QnfF7SF5aYoph_ijDObQ,D' La Santa,4.6,538,$$,2085.34429436201,47.64123,-122.3202,2359 10th Ave E,Moderado
+newamerican,New American,NaGkRnNbLcJdI8cF8JE3hw,Tilikum Place Cafe,4.3,2422,$$,1239.7675564771948,47.617982,-122.347691,407 Cedar St,Moderado
+breakfast_brunch,Breakfast & Brunch,NaGkRnNbLcJdI8cF8JE3hw,Tilikum Place Cafe,4.3,2422,$$,1239.7675564771948,47.617982,-122.347691,407 Cedar St,Moderado
+desserts,Desserts,NaGkRnNbLcJdI8cF8JE3hw,Tilikum Place Cafe,4.3,2422,$$,1239.7675564771948,47.617982,-122.347691,407 Cedar St,Moderado
+mexican,Mexican,x-lXzg9SrRKKzhjO84ZPJw,El Rinconsito,4.2,5,$$,6128.22327003765,47.576913,-122.296828,2921 Martin Luther King Jr Way S,Moderado
+seafood,Seafood,x-lXzg9SrRKKzhjO84ZPJw,El Rinconsito,4.2,5,$$,6128.22327003765,47.576913,-122.296828,2921 Martin Luther King Jr Way S,Moderado
+breakfast_brunch,Breakfast & Brunch,x-lXzg9SrRKKzhjO84ZPJw,El Rinconsito,4.2,5,$$,6128.22327003765,47.576913,-122.296828,2921 Martin Luther King Jr Way S,Moderado
+italian,Italian,XoLfRZ0jA8cf_MYL90OgEA,Cascina Spinasse,4.4,1513,$$$,1959.6220079164282,47.615054,-122.314429,1531 14th Ave,Costoso
+seafood,Seafood,xqH038QcquJEMm5LIZHd5w,Elliott's Oyster House,3.9,4804,$$$,2269.339108780135,47.605426,-122.340786,1201 Alaskan Way,Costoso
+breakfast_brunch,Breakfast & Brunch,09FLRYnePKcUwGDDPIOAkg,Biscuit Bitch,4.2,5143,$$,1746.6614843618133,47.610403716627935,-122.3418319979317,1909 1st Ave,Moderado
+coffee,Coffee & Tea,09FLRYnePKcUwGDDPIOAkg,Biscuit Bitch,4.2,5143,$$,1746.6614843618133,47.610403716627935,-122.3418319979317,1909 1st Ave,Moderado
+southern,Southern,09FLRYnePKcUwGDDPIOAkg,Biscuit Bitch,4.2,5143,$$,1746.6614843618133,47.610403716627935,-122.3418319979317,1909 1st Ave,Moderado
+seafood,Seafood,p1TOF1XkXzLx3a-LF3lDlw,Taylor Shellfish Oyster Bar,4.3,1114,$$$,2975.176042725786,47.59884,-122.33268,410 Occidental Ave S,Costoso
+raw_food,Live/Raw Food,p1TOF1XkXzLx3a-LF3lDlw,Taylor Shellfish Oyster Bar,4.3,1114,$$$,2975.176042725786,47.59884,-122.33268,410 Occidental Ave S,Costoso
+italian,Italian,xFNXW_Pu5IeVnjn9W7JF7A,How to Cook a Wolf,3.8,165,$$,4441.530889211896,47.635889,-122.278226,4200 E Madison St,Moderado
+breakfast_brunch,Breakfast & Brunch,vLkiMZl96vJvkMaXtUEr2g,Skalka,4.5,1221,$$,2296.63386435632,47.604924308449704,-122.33777281165678,77 Spring St,Moderado
+georgian,Georgian,vLkiMZl96vJvkMaXtUEr2g,Skalka,4.5,1221,$$,2296.63386435632,47.604924308449704,-122.33777281165678,77 Spring St,Moderado
+cafes,Cafes,vLkiMZl96vJvkMaXtUEr2g,Skalka,4.5,1221,$$,2296.63386435632,47.604924308449704,-122.33777281165678,77 Spring St,Moderado
+newamerican,New American,Q4dPtOyxv86e-EYjs1aHbw,2120,4.3,725,$$$,1141.3396860227635,47.615793,-122.340224,2120 6th Ave,Costoso
+cocktailbars,Cocktail Bars,Q4dPtOyxv86e-EYjs1aHbw,2120,4.3,725,$$$,1141.3396860227635,47.615793,-122.340224,2120 6th Ave,Costoso
+wine_bars,Wine Bars,Q4dPtOyxv86e-EYjs1aHbw,2120,4.3,725,$$$,1141.3396860227635,47.615793,-122.340224,2120 6th Ave,Costoso
+japanese,Japanese,34dmZRbqMTkH6szwEB2Cxg,Tendon Kohaku,4.5,1586,$$,10308.196808702682,47.6129925,-122.1992539,233 106th Ave NE,Moderado
+vietnamese,Vietnamese,MvVBiJVnn102uPsQ42hTtQ,Phocific Standard Time,4.6,142,$$,1202.9061526565017,47.61461,-122.33708,1923 7th Ave,Moderado
+cocktailbars,Cocktail Bars,MvVBiJVnn102uPsQ42hTtQ,Phocific Standard Time,4.6,142,$$,1202.9061526565017,47.61461,-122.33708,1923 7th Ave,Moderado
+bars,Bars,0v-RKxYMejB30CVDjU15_g,Local Public Eatery,4.0,663,$$,370.8185165823816,47.62233599222463,-122.33696773574796,404 Terry Ave N,Moderado
+newamerican,New American,0v-RKxYMejB30CVDjU15_g,Local Public Eatery,4.0,663,$$,370.8185165823816,47.62233599222463,-122.33696773574796,404 Terry Ave N,Moderado
+bars,Bars,pKqJBANGl_JvC4YNHzXQWg,Donna’s,4.2,155,$$,1150.9450948531323,47.61664730055853,-122.3276014,1355 E Olive Way,Moderado
+italian,Italian,pKqJBANGl_JvC4YNHzXQWg,Donna’s,4.2,155,$$,1150.9450948531323,47.61664730055853,-122.3276014,1355 E Olive Way,Moderado
+greek,Greek,oq5KCmPFKV28BnB4hjpo_g,Lola,4.1,4579,$$,1400.740695291315,47.61332873966613,-122.34020074710423,2000 B 4th Ave,Moderado
+breakfast_brunch,Breakfast & Brunch,oq5KCmPFKV28BnB4hjpo_g,Lola,4.1,4579,$$,1400.740695291315,47.61332873966613,-122.34020074710423,2000 B 4th Ave,Moderado
+bars,Bars,dLh7W_mJbBZG0JW3HihnRw,Half Shell,4.4,168,$$,1750.5823541404388,47.61082268251234,-122.34386958885166,2020 Western Ave,Moderado
+seafood,Seafood,dLh7W_mJbBZG0JW3HihnRw,Half Shell,4.4,168,$$,1750.5823541404388,47.61082268251234,-122.34386958885166,2020 Western Ave,Moderado
+steak,Steakhouses,dLh7W_mJbBZG0JW3HihnRw,Half Shell,4.4,168,$$,1750.5823541404388,47.61082268251234,-122.34386958885166,2020 Western Ave,Moderado
+mediterranean,Mediterranean,lkplVF1__QuD6tKWg0SVLQ,Homer,4.4,419,$$,5761.79955533943,47.57663935518817,-122.31001030040346,3013 Beacon Ave S,Moderado
+mideastern,Middle Eastern,lkplVF1__QuD6tKWg0SVLQ,Homer,4.4,419,$$,5761.79955533943,47.57663935518817,-122.31001030040346,3013 Beacon Ave S,Moderado
+cocktailbars,Cocktail Bars,wfAPhV_N-lqDqVVq-arpzw,Lonely Siren,4.5,91,$$,1959.8265028928931,47.608803,-122.341146,1501 Pike Pl,Moderado
+tapasmallplates,Tapas/Small Plates,wfAPhV_N-lqDqVVq-arpzw,Lonely Siren,4.5,91,$$,1959.8265028928931,47.608803,-122.341146,1501 Pike Pl,Moderado
+portuguese,Portuguese,wfAPhV_N-lqDqVVq-arpzw,Lonely Siren,4.5,91,$$,1959.8265028928931,47.608803,-122.341146,1501 Pike Pl,Moderado
+seafood,Seafood,9OXEAAPONxcA2PQO75fnJQ,The Walrus and the Carpenter,4.2,1993,$$$,5392.483276990266,47.6635262591068,-122.38021871713806,4743 Ballard Ave NW,Costoso
+tapasmallplates,Tapas/Small Plates,9OXEAAPONxcA2PQO75fnJQ,The Walrus and the Carpenter,4.2,1993,$$$,5392.483276990266,47.6635262591068,-122.38021871713806,4743 Ballard Ave NW,Costoso
+mexican,Mexican,JQAKcOzObl2I7vLKZLkBdQ,Fogón Cocina Mexicana,4.4,2099,$$,1408.3278143895134,47.6154187,-122.3241733,600 E Pine St,Moderado
+italian,Italian,LsuT8T44U4pHQdbecjICLg,Haerfest,4.5,68,$$,3551.9666063217564,47.65715,-122.34204,4106 Stone Way N,Moderado
+seafood,Seafood,LsuT8T44U4pHQdbecjICLg,Haerfest,4.5,68,$$,3551.9666063217564,47.65715,-122.34204,4106 Stone Way N,Moderado
+shanghainese,Shanghainese,pCSw62rrwHPzZvkq58yUlQ,Supreme Dumplings - South Lake Union,4.7,220,$$,1007.7094132219611,47.61693,-122.34002,2202 7th Ave,Moderado
+dimsum,Dim Sum,pCSw62rrwHPzZvkq58yUlQ,Supreme Dumplings - South Lake Union,4.7,220,$$,1007.7094132219611,47.61693,-122.34002,2202 7th Ave,Moderado
+taiwanese,Taiwanese,pCSw62rrwHPzZvkq58yUlQ,Supreme Dumplings - South Lake Union,4.7,220,$$,1007.7094132219611,47.61693,-122.34002,2202 7th Ave,Moderado
+cuban,Cuban,Gn5erxCRML47GgbGYdxzFA,Bongos,4.6,1519,$$,5759.629428754318,47.6767449533551,-122.346925400198,6501 Aurora Ave N,Moderado
+caribbean,Caribbean,Gn5erxCRML47GgbGYdxzFA,Bongos,4.6,1519,$$,5759.629428754318,47.6767449533551,-122.346925400198,6501 Aurora Ave N,Moderado
+sandwiches,Sandwiches,Gn5erxCRML47GgbGYdxzFA,Bongos,4.6,1519,$$,5759.629428754318,47.6767449533551,-122.346925400198,6501 Aurora Ave N,Moderado
+breakfast_brunch,Breakfast & Brunch,8Puu4LRQRMyQN4xeAkN-Ug,The Hart and The Hunter,4.1,442,$$,1778.7633705197873,47.60989,-122.34038,111 Pine St,Moderado
+cocktailbars,Cocktail Bars,8Puu4LRQRMyQN4xeAkN-Ug,The Hart and The Hunter,4.1,442,$$,1778.7633705197873,47.60989,-122.34038,111 Pine St,Moderado
+diners,Diners,8Puu4LRQRMyQN4xeAkN-Ug,The Hart and The Hunter,4.1,442,$$,1778.7633705197873,47.60989,-122.34038,111 Pine St,Moderado
+seafood,Seafood,kRGZl39aUj2ueIT1wK-4CQ,Marin,4.7,16,$$,2066.401961385153,47.60696254189681,-122.33409410000002,1101 4th Ave,Moderado
+breakfast_brunch,Breakfast & Brunch,kRGZl39aUj2ueIT1wK-4CQ,Marin,4.7,16,$$,2066.401961385153,47.60696254189681,-122.33409410000002,1101 4th Ave,Moderado
+beerbar,Beer Bar,kRGZl39aUj2ueIT1wK-4CQ,Marin,4.7,16,$$,2066.401961385153,47.60696254189681,-122.33409410000002,1101 4th Ave,Moderado
+laotian,Laotian,1FHWvy2lx3ac-WAnnrawIw,Taurus Ox,4.5,582,$$,2096.317338178352,47.62715009455216,-122.3076367662552,903 19th Ave E,Moderado
+asianfusion,Asian Fusion,1FHWvy2lx3ac-WAnnrawIw,Taurus Ox,4.5,582,$$,2096.317338178352,47.62715009455216,-122.3076367662552,903 19th Ave E,Moderado
+noodles,Noodles,1FHWvy2lx3ac-WAnnrawIw,Taurus Ox,4.5,582,$$,2096.317338178352,47.62715009455216,-122.3076367662552,903 19th Ave E,Moderado
+seafood,Seafood,BG4ZGXyO1srEI_Tly68ReQ,Le Coin,4.4,637,$$$,3757.099526381852,47.657835,-122.350253,4201 Fremont Ave N,Costoso
+french,French,BG4ZGXyO1srEI_Tly68ReQ,Le Coin,4.4,637,$$$,3757.099526381852,47.657835,-122.350253,4201 Fremont Ave N,Costoso
+newamerican,New American,BG4ZGXyO1srEI_Tly68ReQ,Le Coin,4.4,637,$$$,3757.099526381852,47.657835,-122.350253,4201 Fremont Ave N,Costoso
+tex-mex,Tex-Mex,waU7h3jwePqPuZo-OIgaGg,Cactus Restaurants - South Lake Union,4.2,1183,$$,414.1844970692777,47.62192707932265,-122.33695308565096,350 Terry Ave N,Moderado
+mexican,Mexican,waU7h3jwePqPuZo-OIgaGg,Cactus Restaurants - South Lake Union,4.2,1183,$$,414.1844970692777,47.62192707932265,-122.33695308565096,350 Terry Ave N,Moderado
+breakfast_brunch,Breakfast & Brunch,waU7h3jwePqPuZo-OIgaGg,Cactus Restaurants - South Lake Union,4.2,1183,$$,414.1844970692777,47.62192707932265,-122.33695308565096,350 Terry Ave N,Moderado
+asianfusion,Asian Fusion,ZKb-Wk8mnlW1dtXhZLB5zw,Vivienne's Bistro,4.4,116,$$$,1696.5695762625255,47.61032729106211,-122.3334483221292,600 Union St,Costoso
+chinese,Chinese,ZKb-Wk8mnlW1dtXhZLB5zw,Vivienne's Bistro,4.4,116,$$$,1696.5695762625255,47.61032729106211,-122.3334483221292,600 Union St,Costoso
+venues,Venues & Event Spaces,ZKb-Wk8mnlW1dtXhZLB5zw,Vivienne's Bistro,4.4,116,$$$,1696.5695762625255,47.61032729106211,-122.3334483221292,600 Union St,Costoso
+seafood,Seafood,PWKLXxGZI1On2kRcwM8Hxw,RockCreek Seafood & Spirits,4.4,1353,$$$,3925.1335961699115,47.6594842489603,-122.349788737434,4300 Fremont Ave N,Costoso
+breakfast_brunch,Breakfast & Brunch,PWKLXxGZI1On2kRcwM8Hxw,RockCreek Seafood & Spirits,4.4,1353,$$$,3925.1335961699115,47.6594842489603,-122.349788737434,4300 Fremont Ave N,Costoso
+tapasmallplates,Tapas/Small Plates,PWKLXxGZI1On2kRcwM8Hxw,RockCreek Seafood & Spirits,4.4,1353,$$$,3925.1335961699115,47.6594842489603,-122.349788737434,4300 Fremont Ave N,Costoso
+steak,Steakhouses,dCwO2S65LZHuPg-WkKVajQ,Brunello Ristorante,4.3,467,$$,6269.1210947870195,47.68065,-122.31765,7115 Roosevelt Way NE,Moderado
+seafoodmarkets,Seafood Markets,dCwO2S65LZHuPg-WkKVajQ,Brunello Ristorante,4.3,467,$$,6269.1210947870195,47.68065,-122.31765,7115 Roosevelt Way NE,Moderado
+tuscan,Tuscan,dCwO2S65LZHuPg-WkKVajQ,Brunello Ristorante,4.3,467,$$,6269.1210947870195,47.68065,-122.31765,7115 Roosevelt Way NE,Moderado
+thai,Thai,dRI8rhJSnXy6pu-hSBl52Q,Gao Lhao,4.3,157,$$,6125.46266235771,47.68009,-122.324406,7102 Woodlawn Ave NE,Moderado
+noodles,Noodles,dRI8rhJSnXy6pu-hSBl52Q,Gao Lhao,4.3,157,$$,6125.46266235771,47.68009,-122.324406,7102 Woodlawn Ave NE,Moderado
+chinese,Chinese,dRI8rhJSnXy6pu-hSBl52Q,Gao Lhao,4.3,157,$$,6125.46266235771,47.68009,-122.324406,7102 Woodlawn Ave NE,Moderado
+bbq,Barbeque,663yP3mdqau3iMUVblMaAw,Ishoni Yakiniku,4.4,370,$$,1074.015392695091,47.624618,-122.321194,611 Broadway E,Moderado
+japanese,Japanese,663yP3mdqau3iMUVblMaAw,Ishoni Yakiniku,4.4,370,$$,1074.015392695091,47.624618,-122.321194,611 Broadway E,Moderado
+pizza,Pizza,QVmnZZaejnpRQ7A0gG3Zbg,Lupo,4.5,350,$$,3894.0608881329617,47.6591,-122.35023,4303 Fremont Ave N,Moderado
+bars,Bars,QVmnZZaejnpRQ7A0gG3Zbg,Lupo,4.5,350,$$,3894.0608881329617,47.6591,-122.35023,4303 Fremont Ave N,Moderado
+italian,Italian,QVmnZZaejnpRQ7A0gG3Zbg,Lupo,4.5,350,$$,3894.0608881329617,47.6591,-122.35023,4303 Fremont Ave N,Moderado
+seafood,Seafood,yEh-nLj03uJuJNyK37a30w,Bar Harbor,4.1,328,$$,358.4669861893755,47.622493558441505,-122.3338646441632,400 Fairview Ave N,Moderado
+cocktailbars,Cocktail Bars,yEh-nLj03uJuJNyK37a30w,Bar Harbor,4.1,328,$$,358.4669861893755,47.622493558441505,-122.3338646441632,400 Fairview Ave N,Moderado
+thai,Thai,FbR3hCxZI8HPeukE7c-ZJA,Kin Len Thai Night Bites,4.4,1014,$$,3055.3885979197935,47.65115,-122.35023,3517 Fremont Ave N,Moderado
+cocktailbars,Cocktail Bars,FbR3hCxZI8HPeukE7c-ZJA,Kin Len Thai Night Bites,4.4,1014,$$,3055.3885979197935,47.65115,-122.35023,3517 Fremont Ave N,Moderado
+noodles,Noodles,FbR3hCxZI8HPeukE7c-ZJA,Kin Len Thai Night Bites,4.4,1014,$$,3055.3885979197935,47.65115,-122.35023,3517 Fremont Ave N,Moderado
+cocktailbars,Cocktail Bars,_aLHbaIPEO0mb3KzDkRLZw,Dead Line,4.4,479,$$,2706.0020893881047,47.60120750756773,-122.33399185090188,114 1st Ave S,Moderado
+venues,Venues & Event Spaces,_aLHbaIPEO0mb3KzDkRLZw,Dead Line,4.4,479,$$,2706.0020893881047,47.60120750756773,-122.33399185090188,114 1st Ave S,Moderado
+tradamerican,American,_aLHbaIPEO0mb3KzDkRLZw,Dead Line,4.4,479,$$,2706.0020893881047,47.60120750756773,-122.33399185090188,114 1st Ave S,Moderado
+italian,Italian,R7RFX9IlMgNftKT0f9uudQ,Serafina,4.0,898,$$$,1562.613225175945,47.63808,-122.32611,2043 Eastlake Ave E,Costoso
+bars,Bars,R7RFX9IlMgNftKT0f9uudQ,Serafina,4.0,898,$$$,1562.613225175945,47.63808,-122.32611,2043 Eastlake Ave E,Costoso
+tapasmallplates,Tapas/Small Plates,R7RFX9IlMgNftKT0f9uudQ,Serafina,4.0,898,$$$,1562.613225175945,47.63808,-122.32611,2043 Eastlake Ave E,Costoso
+mexican,Mexican,lFfxVj3H7nH1J55Zh6HWjQ,Pancita,4.5,86,$$,5665.913112574045,47.668618,-122.295246,5501 30th Ave NE,Moderado
+korean,Korean,zIczxp6kS-2kyV937xBnAA,Stone Korean Restaurant,4.1,309,$$,532.3454618626406,47.62729,-122.34209,900 Dexter Ave N,Moderado
+bbq,Barbeque,zIczxp6kS-2kyV937xBnAA,Stone Korean Restaurant,4.1,309,$$,532.3454618626406,47.62729,-122.34209,900 Dexter Ave N,Moderado
+asianfusion,Asian Fusion,zIczxp6kS-2kyV937xBnAA,Stone Korean Restaurant,4.1,309,$$,532.3454618626406,47.62729,-122.34209,900 Dexter Ave N,Moderado
+sushi,Sushi Bars,jAgEaQUQMvGC2PsxYjBWOQ,Katsu-Ya,4.4,340,$$,719.9315570251806,47.619252,-122.338099,122 Westlake Ave N,Moderado
+japanese,Japanese,jAgEaQUQMvGC2PsxYjBWOQ,Katsu-Ya,4.4,340,$$,719.9315570251806,47.619252,-122.338099,122 Westlake Ave N,Moderado
+seafood,Seafood,jAgEaQUQMvGC2PsxYjBWOQ,Katsu-Ya,4.4,340,$$,719.9315570251806,47.619252,-122.338099,122 Westlake Ave N,Moderado
+seafood,Seafood,9ZAeoBozT88YTRdk6NOrvg,Mama's Crawfish & Seafood House,4.8,49,$$,1538.5347087985924,47.61587,-122.35023,2630 1st Ave,Moderado
+cocktailbars,Cocktail Bars,UaszJCXczQ-djWsQ0ylVAA,Damn the Weather,3.8,622,$$,2715.8185267232357,47.6011167,-122.3340814,116 1st Ave S,Moderado
+newamerican,New American,UaszJCXczQ-djWsQ0ylVAA,Damn the Weather,3.8,622,$$,2715.8185267232357,47.6011167,-122.3340814,116 1st Ave S,Moderado
+thai,Thai,eM8Ar2FycR0k6oX__DJ_LA,Wild Ginger,4.1,252,$$,913.9583400117231,47.6174752,-122.3392648,2202B 8th Ave,Moderado
+bars,Bars,eM8Ar2FycR0k6oX__DJ_LA,Wild Ginger,4.1,252,$$,913.9583400117231,47.6174752,-122.3392648,2202B 8th Ave,Moderado
+panasian,Pan Asian,eM8Ar2FycR0k6oX__DJ_LA,Wild Ginger,4.1,252,$$,913.9583400117231,47.6174752,-122.3392648,2202B 8th Ave,Moderado
+tapasmallplates,Tapas/Small Plates,qERtBPTw_lLv0fkxw3cRPw,Nue,4.2,1579,$$,1982.9191856271211,47.614735,-122.314502,1519 14th Ave,Moderado
+cocktailbars,Cocktail Bars,qERtBPTw_lLv0fkxw3cRPw,Nue,4.2,1579,$$,1982.9191856271211,47.614735,-122.314502,1519 14th Ave,Moderado
+breakfast_brunch,Breakfast & Brunch,qERtBPTw_lLv0fkxw3cRPw,Nue,4.2,1579,$$,1982.9191856271211,47.614735,-122.314502,1519 14th Ave,Moderado
+indpak,Indian,nXGAae2CgvEribduV-IF2A,Cafe Ashiana,5.0,3,$$,1476.5484543330074,47.615381,-122.322433,1601 Harvard Ave,Moderado
+pakistani,Pakistani,nXGAae2CgvEribduV-IF2A,Cafe Ashiana,5.0,3,$$,1476.5484543330074,47.615381,-122.322433,1601 Harvard Ave,Moderado
+halal,Halal,nXGAae2CgvEribduV-IF2A,Cafe Ashiana,5.0,3,$$,1476.5484543330074,47.615381,-122.322433,1601 Harvard Ave,Moderado
+mediterranean,Mediterranean,5hvXRsi_oep4ArIqKbeM_w,Petra Bistro,4.3,1196,$$,1193.7695396008808,47.61486800066451,-122.3374703,1933 7th Ave,Moderado
+mideastern,Middle Eastern,5hvXRsi_oep4ArIqKbeM_w,Petra Bistro,4.3,1196,$$,1193.7695396008808,47.61486800066451,-122.3374703,1933 7th Ave,Moderado
+greek,Greek,5hvXRsi_oep4ArIqKbeM_w,Petra Bistro,4.3,1196,$$,1193.7695396008808,47.61486800066451,-122.3374703,1933 7th Ave,Moderado
+bars,Bars,VXZx6qvD9Fc4o2cY--Yi8A,Itsumono Seattle,4.3,165,$$,2996.9591615167074,47.59934,-122.32585,610 S Jackson St,Moderado
+gastropubs,Gastropubs,VXZx6qvD9Fc4o2cY--Yi8A,Itsumono Seattle,4.3,165,$$,2996.9591615167074,47.59934,-122.32585,610 S Jackson St,Moderado
+asianfusion,Asian Fusion,VXZx6qvD9Fc4o2cY--Yi8A,Itsumono Seattle,4.3,165,$$,2996.9591615167074,47.59934,-122.32585,610 S Jackson St,Moderado
+italian,Italian,SvZEZbtqpNWjUBurscVfmQ,Due' Cucina - Capitol Hill,4.3,878,$$,1165.678475010668,47.62245,-122.32064,412 Broadway E,Moderado
+pastashops,Pasta Shops,SvZEZbtqpNWjUBurscVfmQ,Due' Cucina - Capitol Hill,4.3,878,$$,1165.678475010668,47.62245,-122.32064,412 Broadway E,Moderado
+guamanian,Guamanian,8BDVnqwiVhjD3L73q4m0WQ,familyfriend,4.1,201,$$,6106.568460919679,47.57358377600617,-122.30904272526124,3315 Beacon Ave S,Moderado
+cocktailbars,Cocktail Bars,8BDVnqwiVhjD3L73q4m0WQ,familyfriend,4.1,201,$$,6106.568460919679,47.57358377600617,-122.30904272526124,3315 Beacon Ave S,Moderado
+burgers,Burgers,8BDVnqwiVhjD3L73q4m0WQ,familyfriend,4.1,201,$$,6106.568460919679,47.57358377600617,-122.30904272526124,3315 Beacon Ave S,Moderado
+seafood,Seafood,2FS5eBVcFJ_W461ylUs38Q,Palisade,3.9,2011,$$$,4237.003147040437,47.630382918920795,-122.39158257054537,2601 W Marina Pl,Costoso
+steak,Steakhouses,2FS5eBVcFJ_W461ylUs38Q,Palisade,3.9,2011,$$$,4237.003147040437,47.630382918920795,-122.39158257054537,2601 W Marina Pl,Costoso
+tradamerican,American,2FS5eBVcFJ_W461ylUs38Q,Palisade,3.9,2011,$$$,4237.003147040437,47.630382918920795,-122.39158257054537,2601 W Marina Pl,Costoso
+cambodian,Cambodian,XKQuZah-vLkIiB_QYkYnoQ,Sophon,4.4,136,$$,6477.694813585998,47.68226,-122.35499,7314 Greenwood Ave N,Moderado
+bbq,Barbeque,XKQuZah-vLkIiB_QYkYnoQ,Sophon,4.4,136,$$,6477.694813585998,47.68226,-122.35499,7314 Greenwood Ave N,Moderado
+cocktailbars,Cocktail Bars,XKQuZah-vLkIiB_QYkYnoQ,Sophon,4.4,136,$$,6477.694813585998,47.68226,-122.35499,7314 Greenwood Ave N,Moderado
+cuban,Cuban,yHEiSwjbykLtFfnEETFElA,Mojito,4.8,34,$$,7376.454579254414,47.6907953,-122.3179309,8511 Roosevelt Way NE,Moderado
+colombian,Colombian,yHEiSwjbykLtFfnEETFElA,Mojito,4.8,34,$$,7376.454579254414,47.6907953,-122.3179309,8511 Roosevelt Way NE,Moderado
+venezuelan,Venezuelan,yHEiSwjbykLtFfnEETFElA,Mojito,4.8,34,$$,7376.454579254414,47.6907953,-122.3179309,8511 Roosevelt Way NE,Moderado
+bars,Bars,HdFCZ3Q7uuejE_eskloPUw,Hatch Cantina,4.3,382,$$,1468.5127864967844,47.61429,-122.34567,200 Bell St,Moderado
+newmexican,New Mexican Cuisine,HdFCZ3Q7uuejE_eskloPUw,Hatch Cantina,4.3,382,$$,1468.5127864967844,47.61429,-122.34567,200 Bell St,Moderado
+breakfast_brunch,Breakfast & Brunch,HdFCZ3Q7uuejE_eskloPUw,Hatch Cantina,4.3,382,$$,1468.5127864967844,47.61429,-122.34567,200 Bell St,Moderado
+vietnamese,Vietnamese,naVsPh-z5pWC1-1LlIXu7g,Xóm,4.1,111,$$,1873.5523222145146,47.613665,-122.317752,1424 11th Ave,Moderado
+beerbar,Beer Bar,naVsPh-z5pWC1-1LlIXu7g,Xóm,4.1,111,$$,1873.5523222145146,47.613665,-122.317752,1424 11th Ave,Moderado
+cocktailbars,Cocktail Bars,naVsPh-z5pWC1-1LlIXu7g,Xóm,4.1,111,$$,1873.5523222145146,47.613665,-122.317752,1424 11th Ave,Moderado
+pizza,Pizza,EwrAoy7XbX8nfemZdDvupA,Cornelly,4.2,333,$$,751.4204147660996,47.624577,-122.325577,601 Summit Ave E,Moderado
+salad,Salad,EwrAoy7XbX8nfemZdDvupA,Cornelly,4.2,333,$$,751.4204147660996,47.624577,-122.325577,601 Summit Ave E,Moderado
+pastashops,Pasta Shops,EwrAoy7XbX8nfemZdDvupA,Cornelly,4.2,333,$$,751.4204147660996,47.624577,-122.325577,601 Summit Ave E,Moderado
+japanese,Japanese,L8RRAd-JZ0Bd4MER0yyX-g,Japonessa Sushi Cocina,4.1,5535,$$,1966.1224094519669,47.60800007333699,-122.33902640292372,1400 1st Ave,Moderado
+sushi,Sushi Bars,L8RRAd-JZ0Bd4MER0yyX-g,Japonessa Sushi Cocina,4.1,5535,$$,1966.1224094519669,47.60800007333699,-122.33902640292372,1400 1st Ave,Moderado
+cocktailbars,Cocktail Bars,L8RRAd-JZ0Bd4MER0yyX-g,Japonessa Sushi Cocina,4.1,5535,$$,1966.1224094519669,47.60800007333699,-122.33902640292372,1400 1st Ave,Moderado
+vietnamese,Vietnamese,IJMWuRKIMUyxTthhwigkgw,The Boat,4.4,355,$$,3297.388693615036,47.599379,-122.31479,1314 S Jackson St,Moderado
+cocktailbars,Cocktail Bars,IBpQ7Nbq9YOWNtJyzAdW6A,Rochambeau,4.4,60,$$,1210.3421445463414,47.62527209170121,-122.3516511,235 Roy St,Moderado
+tradamerican,American,IBpQ7Nbq9YOWNtJyzAdW6A,Rochambeau,4.4,60,$$,1210.3421445463414,47.62527209170121,-122.3516511,235 Roy St,Moderado
+thai,Thai,kHEGz062ppGI2xNrX7sBoQ,Ginger & Scallion,4.2,229,$$,5985.720315216588,47.676143,-122.362791,500 NW 65th St,Moderado
+seafood,Seafood,pgSV58POvGOMW2nSylnBtg,Luke's Lobster ,4.3,446,$$,1847.1809388111108,47.60915,-122.33972,110 Pike St,Moderado
+soup,Soup,pgSV58POvGOMW2nSylnBtg,Luke's Lobster ,4.3,446,$$,1847.1809388111108,47.60915,-122.33972,110 Pike St,Moderado
+sandwiches,Sandwiches,pgSV58POvGOMW2nSylnBtg,Luke's Lobster ,4.3,446,$$,1847.1809388111108,47.60915,-122.33972,110 Pike St,Moderado
+tapasmallplates,Tapas/Small Plates,_z_yU-duavPBAqHB64UpTA,Ciudad,4.4,597,$$,8715.99167206546,47.54814,-122.3169,6118 12th Ave S,Moderado
+seafood,Seafood,b6sirNi-9RiB7bYbDgkFBA,Salt Harvest,4.0,23,$$,2999.987910979923,47.59856,-122.33379,100 S King St,Moderado
+tapas,Tapas Bars,b6sirNi-9RiB7bYbDgkFBA,Salt Harvest,4.0,23,$$,2999.987910979923,47.59856,-122.33379,100 S King St,Moderado
+breakfast_brunch,Breakfast & Brunch,b6sirNi-9RiB7bYbDgkFBA,Salt Harvest,4.0,23,$$,2999.987910979923,47.59856,-122.33379,100 S King St,Moderado
+newamerican,New American,AfS8nsjdOBwwPZQKwVCkGA,Harry's Fine Foods,4.2,318,$$,662.6711486971816,47.624421,-122.326776,601 Bellevue Ave E,Moderado
+chicken_wings,Chicken Wings,SHdJoynIbS_Zf8Iwqyf_QA,Mango Steen's,4.8,12,$$,10351.955311444575,47.5394440714013,-122.28292761838942,6951 Martin Luther King Jr Way S,Moderado
+cajun,Cajun/Creole,SHdJoynIbS_Zf8Iwqyf_QA,Mango Steen's,4.8,12,$$,10351.955311444575,47.5394440714013,-122.28292761838942,6951 Martin Luther King Jr Way S,Moderado
+seafood,Seafood,SHdJoynIbS_Zf8Iwqyf_QA,Mango Steen's,4.8,12,$$,10351.955311444575,47.5394440714013,-122.28292761838942,6951 Martin Luther King Jr Way S,Moderado
+seafood,Seafood,V2OuYYVA55GTGyo602tQuA,Local Tide,4.6,483,$$,3260.6668062481704,47.652017,-122.354154,401 N 36th St,Moderado
+sandwiches,Sandwiches,V2OuYYVA55GTGyo602tQuA,Local Tide,4.6,483,$$,3260.6668062481704,47.652017,-122.354154,401 N 36th St,Moderado
+salad,Salad,V2OuYYVA55GTGyo602tQuA,Local Tide,4.6,483,$$,3260.6668062481704,47.652017,-122.354154,401 N 36th St,Moderado
+wine_bars,Wine Bars,s0YCs4YWJzZSRDN05lIZiQ,Occhi Belli,4.8,25,$$,3977.314121586373,47.66119017890718,-122.33948227018118,1427 N 45th St,Moderado
+italian,Italian,s0YCs4YWJzZSRDN05lIZiQ,Occhi Belli,4.8,25,$$,3977.314121586373,47.66119017890718,-122.33948227018118,1427 N 45th St,Moderado
+seafood,Seafood,3S56qa2qVSuFZrmlyWKaNA,Taylor Shellfish Oyster Bar,4.1,855,$$,1438.459344179824,47.62339528274384,-122.3544378,124 Republican St,Moderado
+bars,Bars,3S56qa2qVSuFZrmlyWKaNA,Taylor Shellfish Oyster Bar,4.1,855,$$,1438.459344179824,47.62339528274384,-122.3544378,124 Republican St,Moderado
+tradamerican,American,3S56qa2qVSuFZrmlyWKaNA,Taylor Shellfish Oyster Bar,4.1,855,$$,1438.459344179824,47.62339528274384,-122.3544378,124 Republican St,Moderado
+sushi,Sushi Bars,dkZiHbwggWsB3QSQhy2New,Rondo,4.4,759,$$,1244.9010788043586,47.62075,-122.32048,224 Broadway E,Moderado
+izakaya,Izakaya,dkZiHbwggWsB3QSQhy2New,Rondo,4.4,759,$$,1244.9010788043586,47.62075,-122.32048,224 Broadway E,Moderado
+cocktailbars,Cocktail Bars,OZ1Nvj5n1ze62vrNVjekMw,Alder & Ash,3.8,216,$$,1587.2966233801735,47.61142,-122.3334,629 Pike St,Moderado
+newamerican,New American,OZ1Nvj5n1ze62vrNVjekMw,Alder & Ash,3.8,216,$$,1587.2966233801735,47.61142,-122.3334,629 Pike St,Moderado
+seafood,Seafood,OZ1Nvj5n1ze62vrNVjekMw,Alder & Ash,3.8,216,$$,1587.2966233801735,47.61142,-122.3334,629 Pike St,Moderado
+steak,Steakhouses,xOOpJ_dtf38UpxmcahCCmg,Gordo Steak,5.0,1,$$,2918.5666563213113,47.59932321819581,-122.33313339999998,323 Occidental Ave S,Moderado
+filipino,Filipino,jSAuvK3UV3wi7tDO96iINg,CheBogz,4.6,149,$$,5480.274470763861,47.57893331417633,-122.31165758395151,2710 Beacon Ave S,Moderado
+seafood,Seafood,6I28wDuMBR5WLMqfKxaoeg,Pike Place Chowder,4.4,9711,$$,1842.4210894368032,47.60939266723893,-122.3411332101374,1530 Post Aly,Moderado
+soup,Soup,6I28wDuMBR5WLMqfKxaoeg,Pike Place Chowder,4.4,9711,$$,1842.4210894368032,47.60939266723893,-122.3411332101374,1530 Post Aly,Moderado
+peruvian,Peruvian,ukAVl19L4tdFOqNeZOhHQQ,Pink Salt Restaurant,4.3,189,$$$,5138.798573906632,47.6394724095648,-122.400885045073,3321 W McGraw St,Costoso
+bars,Bars,ukAVl19L4tdFOqNeZOhHQQ,Pink Salt Restaurant,4.3,189,$$$,5138.798573906632,47.6394724095648,-122.400885045073,3321 W McGraw St,Costoso
+breakfast_brunch,Breakfast & Brunch,ukAVl19L4tdFOqNeZOhHQQ,Pink Salt Restaurant,4.3,189,$$$,5138.798573906632,47.6394724095648,-122.400885045073,3321 W McGraw St,Costoso
+japanese,Japanese,vs5dhED5Yf8kqPp06OD2QQ,Momiji,4.2,2028,$$,1854.2888176889512,47.61482,-122.31657,1522 12th Ave,Moderado
+sushi,Sushi Bars,vs5dhED5Yf8kqPp06OD2QQ,Momiji,4.2,2028,$$,1854.2888176889512,47.61482,-122.31657,1522 12th Ave,Moderado
+asianfusion,Asian Fusion,vs5dhED5Yf8kqPp06OD2QQ,Momiji,4.2,2028,$$,1854.2888176889512,47.61482,-122.31657,1522 12th Ave,Moderado
+italian,Italian,lVSi-ilqM8FzT_HnK7cQ4A,Il Terrazzo Carmine,4.3,737,$$$,2983.807308841289,47.598694662445,-122.33460180661,411 1st Ave S,Costoso
+newamerican,New American,UI-oYFa5vGte-7inChHh3w,Atoma,4.5,115,$$,3976.367037980563,47.66116,-122.34006,1411 N 45th St,Moderado
+newamerican,New American,6AY7UJnznddGbrccPDvuNw,Some Random Bar,4.5,1273,$$,1545.9080875199854,47.6155010022786,-122.349802245912,2604 1st Ave,Moderado
+cocktailbars,Cocktail Bars,6AY7UJnznddGbrccPDvuNw,Some Random Bar,4.5,1273,$$,1545.9080875199854,47.6155010022786,-122.349802245912,2604 1st Ave,Moderado
+cajun,Cajun/Creole,Typ4u1aCYFBXaki_ylNTuQ,S/T Hooligan's,4.7,523,$$,4472.524448583538,47.66023,-122.36568,4354 Leary Way NW,Moderado
+burgers,Burgers,Typ4u1aCYFBXaki_ylNTuQ,S/T Hooligan's,4.7,523,$$,4472.524448583538,47.66023,-122.36568,4354 Leary Way NW,Moderado
+pubs,Pubs,Typ4u1aCYFBXaki_ylNTuQ,S/T Hooligan's,4.7,523,$$,4472.524448583538,47.66023,-122.36568,4354 Leary Way NW,Moderado
+vietnamese,Vietnamese,kh_RJCN-Xn7sP5tenN2WsA,Ba Bar Green,4.4,52,$$,256.7966955851988,47.62343,-122.33684,500 Terry Ave N,Moderado
+asianfusion,Asian Fusion,kh_RJCN-Xn7sP5tenN2WsA,Ba Bar Green,4.4,52,$$,256.7966955851988,47.62343,-122.33684,500 Terry Ave N,Moderado
+vegan,Vegan,kh_RJCN-Xn7sP5tenN2WsA,Ba Bar Green,4.4,52,$$,256.7966955851988,47.62343,-122.33684,500 Terry Ave N,Moderado
+newamerican,New American,nT3E2EORXiaX2aAvUIsVBg,SWeL Restaurant,4.6,497,$$$,3049.155469174026,47.650669376654655,-122.3517321328585,3417 Evanston Ave N,Costoso
+pizza,Pizza,nT3E2EORXiaX2aAvUIsVBg,SWeL Restaurant,4.6,497,$$$,3049.155469174026,47.650669376654655,-122.3517321328585,3417 Evanston Ave N,Costoso
+breakfast_brunch,Breakfast & Brunch,nT3E2EORXiaX2aAvUIsVBg,SWeL Restaurant,4.6,497,$$$,3049.155469174026,47.650669376654655,-122.3517321328585,3417 Evanston Ave N,Costoso
+pizza,Pizza,KwZyRM5iBgTG5R6oNoLRuw,Nirvana,4.9,47,$$,5746.748699187661,47.66802324829052,-122.37915171644237,5401 17th Ave NW,Moderado
+persian,Persian/Iranian,KwZyRM5iBgTG5R6oNoLRuw,Nirvana,4.9,47,$$,5746.748699187661,47.66802324829052,-122.37915171644237,5401 17th Ave NW,Moderado
+mediterranean,Mediterranean,KwZyRM5iBgTG5R6oNoLRuw,Nirvana,4.9,47,$$,5746.748699187661,47.66802324829052,-122.37915171644237,5401 17th Ave NW,Moderado
+filipino,Filipino,ZTJp0VGnGth0KpQgt-DHGw,Musang Seattle,4.4,642,$$$,5303.993370389352,47.58034142829237,-122.3128168581611,2524 Beacon Ave S,Costoso
+gluten_free,Gluten-Free,ZTJp0VGnGth0KpQgt-DHGw,Musang Seattle,4.4,642,$$$,5303.993370389352,47.58034142829237,-122.3128168581611,2524 Beacon Ave S,Costoso
+sushi,Sushi Bars,OAefcMo0Oq2eSoK2F0ZCOg,Sugo Hand Roll Bar,4.3,1020,$$,1813.0726460024268,47.61052,-122.34439,2001 Western Ave,Moderado
+asianfusion,Asian Fusion,OAefcMo0Oq2eSoK2F0ZCOg,Sugo Hand Roll Bar,4.3,1020,$$,1813.0726460024268,47.61052,-122.34439,2001 Western Ave,Moderado
+greek,Greek,LAj25s5eeEP9Tarl-pEzYg,Mykonos Greek Grill,4.4,465,$$,6168.061413866904,47.68056,-122.32531,310 NE 72nd St,Moderado
+newamerican,New American,uHsLwMmgNXimHu1yz3htkg,Ben Paris,4.0,742,$$,1816.2594611296122,47.609385,-122.339304,130 Pike St,Moderado
+cocktailbars,Cocktail Bars,uHsLwMmgNXimHu1yz3htkg,Ben Paris,4.0,742,$$,1816.2594611296122,47.609385,-122.339304,130 Pike St,Moderado
+breakfast_brunch,Breakfast & Brunch,uHsLwMmgNXimHu1yz3htkg,Ben Paris,4.0,742,$$,1816.2594611296122,47.609385,-122.339304,130 Pike St,Moderado
+pizza,Pizza,-FOAQv22SXtSBs7nptI3UA,Serious Pie Downtown,4.1,4841,$$,1434.0055241072632,47.61304626911818,-122.3403525907714,2001 4th Ave,Moderado
+salad,Salad,-FOAQv22SXtSBs7nptI3UA,Serious Pie Downtown,4.1,4841,$$,1434.0055241072632,47.61304626911818,-122.3403525907714,2001 4th Ave,Moderado
+bars,Bars,-FOAQv22SXtSBs7nptI3UA,Serious Pie Downtown,4.1,4841,$$,1434.0055241072632,47.61304626911818,-122.3403525907714,2001 4th Ave,Moderado
+bars,Bars,wQqzxCiUeZBpIC6vUkgBUg,House Of Eve,4.2,118,$$,971.8126429638736,47.61712,-122.33962,730 Blanchard St,Moderado
+comfortfood,Comfort Food,wQqzxCiUeZBpIC6vUkgBUg,House Of Eve,4.2,118,$$,971.8126429638736,47.61712,-122.33962,730 Blanchard St,Moderado
+japanese,Japanese,X6rUPbk-s908w5_5t1bmZQ,Hannyatou,4.6,81,$$,3234.7503241267978,47.65399,-122.34418,1060 N 39th St,Moderado
+cocktailbars,Cocktail Bars,X6rUPbk-s908w5_5t1bmZQ,Hannyatou,4.6,81,$$,3234.7503241267978,47.65399,-122.34418,1060 N 39th St,Moderado
+mexican,Mexican,DJG5FxG61yR5J0pOIBBV0A,La Chingona,4.6,239,$$,6752.773819970281,47.569754286279625,-122.37115823400129,2940 SW Avalon Way,Moderado
+newamerican,New American,BLVe8EsrRKphA8Ivxuavmw,Black Bottle,3.9,1219,$$,1547.8974901349309,47.615422606944385,-122.34971889573106,2600 1st Ave,Moderado
+gastropubs,Gastropubs,BLVe8EsrRKphA8Ivxuavmw,Black Bottle,3.9,1219,$$,1547.8974901349309,47.615422606944385,-122.34971889573106,2600 1st Ave,Moderado
+tapasmallplates,Tapas/Small Plates,BLVe8EsrRKphA8Ivxuavmw,Black Bottle,3.9,1219,$$,1547.8974901349309,47.615422606944385,-122.34971889573106,2600 1st Ave,Moderado
+italian,Italian,Q_xYu-RqixW4O-TlEbc1fA,Assaggio Ristorante,4.0,973,$$,1395.1130864023842,47.61340455203913,-122.34033260000004,2010 4th Ave,Moderado
+pizza,Pizza,Q_xYu-RqixW4O-TlEbc1fA,Assaggio Ristorante,4.0,973,$$,1395.1130864023842,47.61340455203913,-122.34033260000004,2010 4th Ave,Moderado
+venues,Venues & Event Spaces,Q_xYu-RqixW4O-TlEbc1fA,Assaggio Ristorante,4.0,973,$$,1395.1130864023842,47.61340455203913,-122.34033260000004,2010 4th Ave,Moderado
+bbq,Barbeque,E0jzAxh2u7ifsOeZ4qnp6A,Wood Shop BBQ,4.4,809,$$,4009.07398919813,47.59906,-122.29914,2513 S Jackson St,Moderado
+sandwiches,Sandwiches,E0jzAxh2u7ifsOeZ4qnp6A,Wood Shop BBQ,4.4,809,$$,4009.07398919813,47.59906,-122.29914,2513 S Jackson St,Moderado
+beer_and_wine,"Beer, Wine & Spirits",E0jzAxh2u7ifsOeZ4qnp6A,Wood Shop BBQ,4.4,809,$$,4009.07398919813,47.59906,-122.29914,2513 S Jackson St,Moderado
+pizza,Pizza,dCm7vyNqJOLD0tz6m7_n4g,True North Taproom,4.7,3,$$,197.92607915330572,47.626406,-122.333242,800 Fairview Ave N,Moderado
+beerbar,Beer Bar,dCm7vyNqJOLD0tz6m7_n4g,True North Taproom,4.7,3,$$,197.92607915330572,47.626406,-122.333242,800 Fairview Ave N,Moderado
+wine_bars,Wine Bars,dCm7vyNqJOLD0tz6m7_n4g,True North Taproom,4.7,3,$$,197.92607915330572,47.626406,-122.333242,800 Fairview Ave N,Moderado
+korean,Korean,ZHMHUTDxXhufLU-iFSNntg,Hanok,4.5,178,$$,4234.20200650549,47.63383,-122.28028,4021 E Madison St,Moderado
+asianfusion,Asian Fusion,ZHMHUTDxXhufLU-iFSNntg,Hanok,4.5,178,$$,4234.20200650549,47.63383,-122.28028,4021 E Madison St,Moderado
+bars,Bars,fxyHWmfzcdjImgQ_UYHoTw,Bar Cotto,4.4,432,$$,2086.828074772105,47.6146934,-122.3127642,1546 15th Ave,Moderado
+pizza,Pizza,fxyHWmfzcdjImgQ_UYHoTw,Bar Cotto,4.4,432,$$,2086.828074772105,47.6146934,-122.3127642,1546 15th Ave,Moderado
+italian,Italian,fxyHWmfzcdjImgQ_UYHoTw,Bar Cotto,4.4,432,$$,2086.828074772105,47.6146934,-122.3127642,1546 15th Ave,Moderado
+steak,Steakhouses,ucG8-u7r4plZrAKbHX9_Ow,The Butcher's Table,4.1,822,$$$$,919.3374181169905,47.6174,-122.33869,2121 Westlake Ave,Muy costoso
+butcher,Butcher,ucG8-u7r4plZrAKbHX9_Ow,The Butcher's Table,4.1,822,$$$$,919.3374181169905,47.6174,-122.33869,2121 Westlake Ave,Muy costoso
+wine_bars,Wine Bars,ucG8-u7r4plZrAKbHX9_Ow,The Butcher's Table,4.1,822,$$$$,919.3374181169905,47.6174,-122.33869,2121 Westlake Ave,Muy costoso
+bars,Bars,pMO1xkA_-h4VrYylvcjnkg,Single Shot,4.4,344,$$,757.3189468181336,47.624687,-122.325476,611 Summit Ave E,Moderado
+newamerican,New American,pMO1xkA_-h4VrYylvcjnkg,Single Shot,4.4,344,$$,757.3189468181336,47.624687,-122.325476,611 Summit Ave E,Moderado
+mexican,Mexican,1xKrv2QFYV-5A83fOUtlOQ,Pablo y Pablo,3.8,602,$$,2503.8404886167364,47.64795472628637,-122.33840052820192,1605 N 34th St,Moderado
+cocktailbars,Cocktail Bars,1xKrv2QFYV-5A83fOUtlOQ,Pablo y Pablo,3.8,602,$$,2503.8404886167364,47.64795472628637,-122.33840052820192,1605 N 34th St,Moderado
+tacos,Tacos,nwrKWcWG1_g8nyUaaUwqlA,Tacos Chukis,4.3,618,$,522.2627992682246,47.6270336126469,-122.342103158844,832 Dexter Ave N,Económico
+sandwiches,Sandwiches,nwrKWcWG1_g8nyUaaUwqlA,Tacos Chukis,4.3,618,$,522.2627992682246,47.6270336126469,-122.342103158844,832 Dexter Ave N,Económico
+newamerican,New American,Sbj_J9u0CgiKOo371bD4Kg,Violet,4.4,203,$$$,1683.652658364209,47.61732,-122.31664,1734 12th Ave,Costoso
+bakeries,Bakeries,NxwrJPJLzTs0k0DQ-QCo1A,Piroshky Piroshky,4.3,8035,$,1807.93681585953,47.60991,-122.34231,1908 Pike Pl,Económico
+russian,Russian,NxwrJPJLzTs0k0DQ-QCo1A,Piroshky Piroshky,4.3,8035,$,1807.93681585953,47.60991,-122.34231,1908 Pike Pl,Económico
+sandwiches,Sandwiches,kQ2Y9qy8SOkUqRIDttrfxA,Bleuwiches,4.4,78,$$,331.49372141930877,47.62274347407821,-122.3339013,400 Fairview Ave N,Moderado
+breakfast_brunch,Breakfast & Brunch,kQ2Y9qy8SOkUqRIDttrfxA,Bleuwiches,4.4,78,$$,331.49372141930877,47.62274347407821,-122.3339013,400 Fairview Ave N,Moderado
+tradamerican,American,kQ2Y9qy8SOkUqRIDttrfxA,Bleuwiches,4.4,78,$$,331.49372141930877,47.62274347407821,-122.3339013,400 Fairview Ave N,Moderado
+foodtrucks,Food Trucks,ENxs0vvtkJYxQqaZ3sbEjw,My Friend Derek's,4.6,90,$$,4819.271831300572,47.6688398,-122.3334183,2108 N 55th St,Moderado
+pizza,Pizza,ENxs0vvtkJYxQqaZ3sbEjw,My Friend Derek's,4.6,90,$$,4819.271831300572,47.6688398,-122.3334183,2108 N 55th St,Moderado
+caribbean,Caribbean,FiqWlQ9hlnD5adZ_F-cUBg,Taste of the Caribbean,4.3,352,$$,2576.8269208473343,47.6064447,-122.3159876,1212 E Jefferson St,Moderado
+vietnamese,Vietnamese,iXq_Hq0zcmLUuw1k6Q_1Ig,Sizzle&Crunch,4.0,174,$$,327.18670770296006,47.62394815041141,-122.33919404408742,500 9th Ave N,Moderado
+asianfusion,Asian Fusion,iXq_Hq0zcmLUuw1k6Q_1Ig,Sizzle&Crunch,4.0,174,$$,327.18670770296006,47.62394815041141,-122.33919404408742,500 9th Ave N,Moderado
+gluten_free,Gluten-Free,iXq_Hq0zcmLUuw1k6Q_1Ig,Sizzle&Crunch,4.0,174,$$,327.18670770296006,47.62394815041141,-122.33919404408742,500 9th Ave N,Moderado
+honduran,Honduran,picSw4rrQCoJSz0Abky_bw,La Cabaña,4.6,512,$$,8934.802547036816,47.7052,-122.35088,606 N 105th St,Moderado
+salvadoran,Salvadoran,picSw4rrQCoJSz0Abky_bw,La Cabaña,4.6,512,$$,8934.802547036816,47.7052,-122.35088,606 N 105th St,Moderado
+nicaraguan,Nicaraguan,picSw4rrQCoJSz0Abky_bw,La Cabaña,4.6,512,$$,8934.802547036816,47.7052,-122.35088,606 N 105th St,Moderado
+japanese,Japanese,JyGA_iaBmyaSxwQeCc7SWw,Star Sushi & Bar,4.7,286,$$,1125.6121426402083,47.624122,-122.320589,538 Broadway E,Moderado
+cocktailbars,Cocktail Bars,JyGA_iaBmyaSxwQeCc7SWw,Star Sushi & Bar,4.7,286,$$,1125.6121426402083,47.624122,-122.320589,538 Broadway E,Moderado
+sushi,Sushi Bars,JyGA_iaBmyaSxwQeCc7SWw,Star Sushi & Bar,4.7,286,$$,1125.6121426402083,47.624122,-122.320589,538 Broadway E,Moderado
+wine_bars,Wine Bars,PPrY8RkFfffWLCSX4kNHXQ,Le Caviste,4.6,364,$$,1221.0213425800666,47.6145686,-122.3366618,1919 7th Ave,Moderado
+french,French,PPrY8RkFfffWLCSX4kNHXQ,Le Caviste,4.6,364,$$,1221.0213425800666,47.6145686,-122.3366618,1919 7th Ave,Moderado
+beer_and_wine,"Beer, Wine & Spirits",PPrY8RkFfffWLCSX4kNHXQ,Le Caviste,4.6,364,$$,1221.0213425800666,47.6145686,-122.3366618,1919 7th Ave,Moderado
+italian,Italian,CDbu6A1fVHm8sZbDbD-x7A,Altura,4.4,707,$$$$,1062.1678244167583,47.62488,-122.32115,617 Broadway E,Muy costoso
+thai,Thai,l9FbCfu3mV1FxanDNk-SKQ,E-Jae Pak Mor,4.7,300,$$,3106.424166625697,47.59811530428285,-122.32746934110452,504 5th Ave S,Moderado
+noodles,Noodles,l9FbCfu3mV1FxanDNk-SKQ,E-Jae Pak Mor,4.7,300,$$,3106.424166625697,47.59811530428285,-122.32746934110452,504 5th Ave S,Moderado
+asianfusion,Asian Fusion,ReRHjT_Xan0LvfVQCASI6A,KinD,4.9,54,$$,7993.70941820418,47.56262,-122.38711,4509 California Ave SW,Moderado
+noodles,Noodles,ReRHjT_Xan0LvfVQCASI6A,KinD,4.9,54,$$,7993.70941820418,47.56262,-122.38711,4509 California Ave SW,Moderado
+chinese,Chinese,ReRHjT_Xan0LvfVQCASI6A,KinD,4.9,54,$$,7993.70941820418,47.56262,-122.38711,4509 California Ave SW,Moderado
+thai,Thai,bBDeZ3QkljIbPPeQ__Xq-w,Noi Thai Cuisine,4.0,1433,$$,2085.4933024016705,47.60687,-122.33848,1303 1st Ave,Moderado
+cocktailbars,Cocktail Bars,bBDeZ3QkljIbPPeQ__Xq-w,Noi Thai Cuisine,4.0,1433,$$,2085.4933024016705,47.60687,-122.33848,1303 1st Ave,Moderado
+argentine,Argentine,MMPU8deeo2uO6tGT5TV_UA,Maria Luisa Empanadas,4.7,117,$,4990.287793065017,47.66390089999999,-122.37003342883608,928 Leary Way NW,Económico
+empanadas,Empanadas,MMPU8deeo2uO6tGT5TV_UA,Maria Luisa Empanadas,4.7,117,$,4990.287793065017,47.66390089999999,-122.37003342883608,928 Leary Way NW,Económico
+latin,Latin American,MMPU8deeo2uO6tGT5TV_UA,Maria Luisa Empanadas,4.7,117,$,4990.287793065017,47.66390089999999,-122.37003342883608,928 Leary Way NW,Económico
+hotpot,Hot Pot,k6KA5-Gn1MbUBHS1GE_uNw,Qiao Lin Hotpot - Seattle,4.6,392,$$$,1496.618547484897,47.61214,-122.3334,1510 7th Ave,Costoso
+seafood,Seafood,k6KA5-Gn1MbUBHS1GE_uNw,Qiao Lin Hotpot - Seattle,4.6,392,$$$,1496.618547484897,47.61214,-122.3334,1510 7th Ave,Costoso
+chinese,Chinese,k6KA5-Gn1MbUBHS1GE_uNw,Qiao Lin Hotpot - Seattle,4.6,392,$$$,1496.618547484897,47.61214,-122.3334,1510 7th Ave,Costoso
+asianfusion,Asian Fusion,rJNKkTEmNZvAsRbUt2yq1w,Woo Bar & Kitchen,4.4,163,$$,1520.4178064099544,47.62377687383311,-122.3556267,515 1st Ave N,Moderado
+cocktailbars,Cocktail Bars,rJNKkTEmNZvAsRbUt2yq1w,Woo Bar & Kitchen,4.4,163,$$,1520.4178064099544,47.62377687383311,-122.3556267,515 1st Ave N,Moderado
+breakfast_brunch,Breakfast & Brunch,rJNKkTEmNZvAsRbUt2yq1w,Woo Bar & Kitchen,4.4,163,$$,1520.4178064099544,47.62377687383311,-122.3556267,515 1st Ave N,Moderado
+ramen,Ramen,m7_Q-ap4MmrYs2qc4X7PyQ,Ramen Danbo,4.3,2426,$$,1850.829030204723,47.61548,-122.31594,1222 E Pine St,Moderado
+noodles,Noodles,m7_Q-ap4MmrYs2qc4X7PyQ,Ramen Danbo,4.3,2426,$$,1850.829030204723,47.61548,-122.31594,1222 E Pine St,Moderado
+caribbean,Caribbean,rGWsX_7SDtgPYXF6subJ3w,Paseo,4.0,592,$$,4349.433690292336,47.58644,-122.33379,1760 1st Ave S,Moderado
+cuban,Cuban,rGWsX_7SDtgPYXF6subJ3w,Paseo,4.0,592,$$,4349.433690292336,47.58644,-122.33379,1760 1st Ave S,Moderado
+sandwiches,Sandwiches,rGWsX_7SDtgPYXF6subJ3w,Paseo,4.0,592,$$,4349.433690292336,47.58644,-122.33379,1760 1st Ave S,Moderado
+spanish,Spanish,xQ5-E7XmYAFKJklTdJGKFQ,MariPili Tapas Bar,4.2,155,$$,2033.5160770612813,47.61204,-122.3171,1117 12th Ave,Moderado
+tapas,Tapas Bars,xQ5-E7XmYAFKJklTdJGKFQ,MariPili Tapas Bar,4.2,155,$$,2033.5160770612813,47.61204,-122.3171,1117 12th Ave,Moderado
+newamerican,New American,hEls5TeoqMGSoi89fK6Cdg,FlintCreek Cattle,4.3,683,$$$,7371.153741231398,47.6904199617095,-122.355570159853,8421 Greenwood Ave N,Costoso
+steak,Steakhouses,hEls5TeoqMGSoi89fK6Cdg,FlintCreek Cattle,4.3,683,$$$,7371.153741231398,47.6904199617095,-122.355570159853,8421 Greenwood Ave N,Costoso
+bars,Bars,hEls5TeoqMGSoi89fK6Cdg,FlintCreek Cattle,4.3,683,$$$,7371.153741231398,47.6904199617095,-122.355570159853,8421 Greenwood Ave N,Costoso
+italian,Italian,4nNopnnahgbaa6tOiYqCzg,Il Nido,4.5,344,$$,7707.970103198056,47.57845,-122.41104,2717 61st Ave SW,Moderado
+distilleries,Distilleries,8s5pSpFf9_roVzvCYYaCbg,The Fremont Social,5.0,1,$$,3299.4340473223624,47.651565,-122.35656,132 N Canal St,Moderado
+cocktailbars,Cocktail Bars,8s5pSpFf9_roVzvCYYaCbg,The Fremont Social,5.0,1,$$,3299.4340473223624,47.651565,-122.35656,132 N Canal St,Moderado
+newamerican,New American,8s5pSpFf9_roVzvCYYaCbg,The Fremont Social,5.0,1,$$,3299.4340473223624,47.651565,-122.35656,132 N Canal St,Moderado
+hkcafe,Hong Kong Style Cafe,7sKYAmbDENphkWk2zhOIGg,A+ Hong Kong Restaurant,4.4,227,$$,3149.55305030869,47.59821,-122.32437,667 S King St,Moderado
+cantonese,Cantonese,7sKYAmbDENphkWk2zhOIGg,A+ Hong Kong Restaurant,4.4,227,$$,3149.55305030869,47.59821,-122.32437,667 S King St,Moderado
+noodles,Noodles,7sKYAmbDENphkWk2zhOIGg,A+ Hong Kong Restaurant,4.4,227,$$,3149.55305030869,47.59821,-122.32437,667 S King St,Moderado
+bars,Bars,Xgeb-8Fr6FvDMOTuw7r0NQ,Sisters And Brothers,3.8,827,$$,2217.908333349034,47.62443,-122.36505,544 Elliott Ave W,Moderado
+sandwiches,Sandwiches,Xgeb-8Fr6FvDMOTuw7r0NQ,Sisters And Brothers,3.8,827,$$,2217.908333349034,47.62443,-122.36505,544 Elliott Ave W,Moderado
+chickenshop,Chicken Shop,Xgeb-8Fr6FvDMOTuw7r0NQ,Sisters And Brothers,3.8,827,$$,2217.908333349034,47.62443,-122.36505,544 Elliott Ave W,Moderado
+mexican,Mexican,AN4L1f5yQF0wW-J97JSceg,Sal Y Limon,4.6,481,$$,1551.0335969224286,47.62506,-122.35619,10 Mercer St,Moderado
+bars,Bars,AN4L1f5yQF0wW-J97JSceg,Sal Y Limon,4.6,481,$$,1551.0335969224286,47.62506,-122.35619,10 Mercer St,Moderado
+thai,Thai,mO-OPKmvA4VtpZHoAlvFxA,Kin Dee,4.3,237,$$,2596.1047547612893,47.61913,-122.30235,2301 E Madison St,Moderado
+newamerican,New American,6RIduFsu4oCRRe0cwZl0Nw,Betty,4.0,434,$$,1819.3651201740129,47.63267,-122.35727,1507 Queen Anne Ave N,Moderado
+gourmet,Specialty Food,6RIduFsu4oCRRe0cwZl0Nw,Betty,4.0,434,$$,1819.3651201740129,47.63267,-122.35727,1507 Queen Anne Ave N,Moderado
+cocktailbars,Cocktail Bars,6RIduFsu4oCRRe0cwZl0Nw,Betty,4.0,434,$$,1819.3651201740129,47.63267,-122.35727,1507 Queen Anne Ave N,Moderado
+asianfusion,Asian Fusion,UMWigSBp30eQtgMdW3h5Rg,Di Fiora,4.3,753,$$,1642.018322600152,47.61288,-122.3242,1320 University St,Moderado
+cocktailbars,Cocktail Bars,UMWigSBp30eQtgMdW3h5Rg,Di Fiora,4.3,753,$$,1642.018322600152,47.61288,-122.3242,1320 University St,Moderado
+italian,Italian,UMWigSBp30eQtgMdW3h5Rg,Di Fiora,4.3,753,$$,1642.018322600152,47.61288,-122.3242,1320 University St,Moderado
+mexican,Mexican,t2b3RRs-tjOg-_TZd66mVQ,La Palmera Family Restaurant,4.0,242,$$,339.87856907744276,47.62437,-122.33943,901 Mercer St,Moderado
+sushi,Sushi Bars,YSQiqH7RIWORk_Qp-A4SOg,Shiro's,4.3,2826,$$$$,1487.361793025024,47.6147782162181,-122.347327076057,2401 2nd Ave,Muy costoso
+japanese,Japanese,YSQiqH7RIWORk_Qp-A4SOg,Shiro's,4.3,2826,$$$$,1487.361793025024,47.6147782162181,-122.347327076057,2401 2nd Ave,Muy costoso
+seafood,Seafood,IWZNSvdNJVfXMePsNTk4JQ,Salty's on Alki,3.8,2612,$$$,5310.3444204640355,47.586547884815324,-122.37644144373554,1936 Harbor Ave SW,Costoso
+venues,Venues & Event Spaces,IWZNSvdNJVfXMePsNTk4JQ,Salty's on Alki,3.8,2612,$$$,5310.3444204640355,47.586547884815324,-122.37644144373554,1936 Harbor Ave SW,Costoso
+newamerican,New American,IWZNSvdNJVfXMePsNTk4JQ,Salty's on Alki,3.8,2612,$$$,5310.3444204640355,47.586547884815324,-122.37644144373554,1936 Harbor Ave SW,Costoso
+newamerican,New American,FrHhYevaOhs40xpuOpQiHg,Canlis,4.0,1909,$$$$,2120.009735574124,47.6430119,-122.3467676,2576 Aurora Ave N,Muy costoso
+seafood,Seafood,FrHhYevaOhs40xpuOpQiHg,Canlis,4.0,1909,$$$$,2120.009735574124,47.6430119,-122.3467676,2576 Aurora Ave N,Muy costoso
+italian,Italian,lHEIllz-ZhHgdrPrayjMYg,Bar Sosta,4.8,5,$$,2973.1734193809125,47.598838,-122.334591,409 1st Ave S,Moderado
+pizza,Pizza,lHEIllz-ZhHgdrPrayjMYg,Bar Sosta,4.8,5,$$,2973.1734193809125,47.598838,-122.334591,409 1st Ave S,Moderado
+cocktailbars,Cocktail Bars,lHEIllz-ZhHgdrPrayjMYg,Bar Sosta,4.8,5,$$,2973.1734193809125,47.598838,-122.334591,409 1st Ave S,Moderado
+mexican,Mexican,17kjwMEcG9RpqawjXoF9MQ,Koko's,4.5,181,$$,1877.8122498153798,47.612437693814634,-122.3196653,1201 10th Ave,Moderado
+cocktailbars,Cocktail Bars,17kjwMEcG9RpqawjXoF9MQ,Koko's,4.5,181,$$,1877.8122498153798,47.612437693814634,-122.3196653,1201 10th Ave,Moderado
+latin,Latin American,17kjwMEcG9RpqawjXoF9MQ,Koko's,4.5,181,$$,1877.8122498153798,47.612437693814634,-122.3196653,1201 10th Ave,Moderado
+italian,Italian,CB8GBAr5aUA_0Zii7fUsvQ,Cotto Belltown,4.4,133,$$,1450.2739340991475,47.61460332336834,-122.3460893,2318 2nd Ave,Moderado
+breakfast_brunch,Breakfast & Brunch,jY6dEXwUOCwFKbyJWg5PWg,Dreamland Bar & Diner,4.5,341,$$,2988.606354241384,47.650109,-122.35162,3401 Evanston Ave N,Moderado
+beerbar,Beer Bar,jY6dEXwUOCwFKbyJWg5PWg,Dreamland Bar & Diner,4.5,341,$$,2988.606354241384,47.650109,-122.35162,3401 Evanston Ave N,Moderado
+cocktailbars,Cocktail Bars,jY6dEXwUOCwFKbyJWg5PWg,Dreamland Bar & Diner,4.5,341,$$,2988.606354241384,47.650109,-122.35162,3401 Evanston Ave N,Moderado
+desserts,Desserts,scZE9CoorAjDPO4CiVTRHg,Simply Soulful,4.1,501,$$,3969.9394769773257,47.59846,-122.3009607,2321 S Jackson St,Moderado
+soulfood,Soul Food,scZE9CoorAjDPO4CiVTRHg,Simply Soulful,4.1,501,$$,3969.9394769773257,47.59846,-122.3009607,2321 S Jackson St,Moderado
+southern,Southern,scZE9CoorAjDPO4CiVTRHg,Simply Soulful,4.1,501,$$,3969.9394769773257,47.59846,-122.3009607,2321 S Jackson St,Moderado
+mediterranean,Mediterranean,sOupzjTxg6Crwj9DTxINmA,Grappa,4.2,530,$$$,2154.2461513704857,47.63857914371605,-122.35674349997264,2 W Boston St,Costoso
+lounges,Lounges,sOupzjTxg6Crwj9DTxINmA,Grappa,4.2,530,$$$,2154.2461513704857,47.63857914371605,-122.35674349997264,2 W Boston St,Costoso
+wine_bars,Wine Bars,sOupzjTxg6Crwj9DTxINmA,Grappa,4.2,530,$$$,2154.2461513704857,47.63857914371605,-122.35674349997264,2 W Boston St,Costoso
+soup,Soup,o6NnFJwKAHbJQ3NtsV8nCA,COMMUNION Restaurant and Bar,4.3,547,$$$,2888.3158187233007,47.6131125893562,-122.30165103740524,2350 E Union St,Costoso
+cocktailbars,Cocktail Bars,o6NnFJwKAHbJQ3NtsV8nCA,COMMUNION Restaurant and Bar,4.3,547,$$$,2888.3158187233007,47.6131125893562,-122.30165103740524,2350 E Union St,Costoso
+southern,Southern,o6NnFJwKAHbJQ3NtsV8nCA,COMMUNION Restaurant and Bar,4.3,547,$$$,2888.3158187233007,47.6131125893562,-122.30165103740524,2350 E Union St,Costoso
+tapas,Tapas Bars,-pa-22jT0ssGBiBaGQWiqA,The Harvest Vine,4.3,759,$$$,2881.554293687361,47.62258,-122.29725,2701 E Madison St,Costoso
+spanish,Spanish,-pa-22jT0ssGBiBaGQWiqA,The Harvest Vine,4.3,759,$$$,2881.554293687361,47.62258,-122.29725,2701 E Madison St,Costoso
+basque,Basque,-pa-22jT0ssGBiBaGQWiqA,The Harvest Vine,4.3,759,$$$,2881.554293687361,47.62258,-122.29725,2701 E Madison St,Costoso
+vietnamese,Vietnamese,jQ_R43o6HYkLzjpe-xD7AQ,Ba Bar,3.6,418,$$,256.7966955851988,47.62343,-122.33684,500 Terry Ave N,Moderado
+cocktailbars,Cocktail Bars,jQ_R43o6HYkLzjpe-xD7AQ,Ba Bar,3.6,418,$$,256.7966955851988,47.62343,-122.33684,500 Terry Ave N,Moderado
+bakeries,Bakeries,jQ_R43o6HYkLzjpe-xD7AQ,Ba Bar,3.6,418,$$,256.7966955851988,47.62343,-122.33684,500 Terry Ave N,Moderado
+mediterranean,Mediterranean,uFB9RgxB3rV_YSjHlgeTgQ,Cicchetti,5.0,2,$$,1554.4556075412338,47.638079,-122.326362,121 E Boston St,Moderado
+wine_bars,Wine Bars,uFB9RgxB3rV_YSjHlgeTgQ,Cicchetti,5.0,2,$$,1554.4556075412338,47.638079,-122.326362,121 E Boston St,Moderado
+cocktailbars,Cocktail Bars,uFB9RgxB3rV_YSjHlgeTgQ,Cicchetti,5.0,2,$$,1554.4556075412338,47.638079,-122.326362,121 E Boston St,Moderado
+bike_repair_maintenance,Bike Repair/Maintenance,eqsdkewbNSUtSBvU5JWobg,Peloton,4.7,179,$$,2594.139537806615,47.60636660670017,-122.3157492,1220 E Jefferson St,Moderado
+coffee,Coffee & Tea,eqsdkewbNSUtSBvU5JWobg,Peloton,4.7,179,$$,2594.139537806615,47.60636660670017,-122.3157492,1220 E Jefferson St,Moderado
+newamerican,New American,eqsdkewbNSUtSBvU5JWobg,Peloton,4.7,179,$$,2594.139537806615,47.60636660670017,-122.3157492,1220 E Jefferson St,Moderado
+seafood,Seafood,EQOXcRldkaFT9Ui57ldP2g,International Lobster Rolls,4.9,67,$$,3146.642721943169,47.59869,-122.32219,414 8th Ave S,Moderado
+asianfusion,Asian Fusion,EQOXcRldkaFT9Ui57ldP2g,International Lobster Rolls,4.9,67,$$,3146.642721943169,47.59869,-122.32219,414 8th Ave S,Moderado
+turkish,Turkish,VWu6k0UK-5SpUK7K4AhHPA,Hamdi,4.1,172,$$,3972.8636200347873,47.65647540335664,-122.36198949029796,4012 Leary Way NW,Moderado
+taiwanese,Taiwanese,ud5NuBZka9lVZdRlhQDrjQ,Din Tai Fung,4.2,3025,$$,4823.277970480084,47.66160871383414,-122.29978164645438,2621 NE 46th St,Moderado
+shanghainese,Shanghainese,ud5NuBZka9lVZdRlhQDrjQ,Din Tai Fung,4.2,3025,$$,4823.277970480084,47.66160871383414,-122.29978164645438,2621 NE 46th St,Moderado
+dimsum,Dim Sum,ud5NuBZka9lVZdRlhQDrjQ,Din Tai Fung,4.2,3025,$$,4823.277970480084,47.66160871383414,-122.29978164645438,2621 NE 46th St,Moderado
+italian,Italian,j4hMaEdBcD8bEN6-N10Tsw,Cheese Room Seattle,4.2,130,$$,1293.6753370771935,47.615024423562566,-122.3280631,1215 Pine St,Moderado
+french,French,Lk7UrSA-vlkRI-m_z6UUOQ,L'Oursin,4.1,176,$$$,2672.4432323969713,47.60601,-122.31473,1315 E Jefferson St,Costoso
+beer_and_wine,"Beer, Wine & Spirits",Lk7UrSA-vlkRI-m_z6UUOQ,L'Oursin,4.1,176,$$$,2672.4432323969713,47.60601,-122.31473,1315 E Jefferson St,Costoso
+izakaya,Izakaya,_wPEVw2gQpySK5GCA3dbsA,Tamari Bar,4.2,736,$$,1357.1808410970793,47.61537,-122.32534,500 E Pine St,Moderado
+tuscan,Tuscan,r17adtCvWYvTexfLrQX56w,Cantinetta,3.9,502,$$$,2930.5644910646092,47.65187399317289,-122.3360993085802,3650 Wallingford Ave,Costoso
+chinese,Chinese,s1KxyLIx8u4ltDavPJgm_g,Dough Zone Dumpling House - Downtown Seattle,4.2,1591,$$,1391.1035943686215,47.613215,-122.332141,815 Pine St,Moderado
+noodles,Noodles,s1KxyLIx8u4ltDavPJgm_g,Dough Zone Dumpling House - Downtown Seattle,4.2,1591,$$,1391.1035943686215,47.613215,-122.332141,815 Pine St,Moderado
+comfortfood,Comfort Food,s1KxyLIx8u4ltDavPJgm_g,Dough Zone Dumpling House - Downtown Seattle,4.2,1591,$$,1391.1035943686215,47.613215,-122.332141,815 Pine St,Moderado
+tradamerican,American,59pvPYSI-GbC6aQEUS90hg,Life On Mars,4.0,403,$$,1590.9864022062138,47.614232,-122.322399,722 E Pike St,Moderado
+cocktailbars,Cocktail Bars,59pvPYSI-GbC6aQEUS90hg,Life On Mars,4.0,403,$$,1590.9864022062138,47.614232,-122.322399,722 E Pike St,Moderado
+lounges,Lounges,59pvPYSI-GbC6aQEUS90hg,Life On Mars,4.0,403,$$,1590.9864022062138,47.614232,-122.322399,722 E Pike St,Moderado
+ramen,Ramen,FNar3tlf5EPsUTuURaYTEQ,Kajiken,4.5,205,$$,1667.2961864481304,47.616263,-122.317993,1640 11th Ave,Moderado
+burgers,Burgers,G9C8f2-PO-y3RtHZ1nZbuA,New Burbs Burgers,4.6,5,$$,6540.239783757957,47.56964,-122.36276,3809 Delridge Way SW,Moderado
+venues,Venues & Event Spaces,G9C8f2-PO-y3RtHZ1nZbuA,New Burbs Burgers,4.6,5,$$,6540.239783757957,47.56964,-122.36276,3809 Delridge Way SW,Moderado
+comfortfood,Comfort Food,MR_l59qW3luE161L6_dPgQ,Restaurant Christine,4.5,110,$$,4819.974188037096,47.66876,-122.33183,2227 N 56th St,Moderado
+newamerican,New American,MR_l59qW3luE161L6_dPgQ,Restaurant Christine,4.5,110,$$,4819.974188037096,47.66876,-122.33183,2227 N 56th St,Moderado
+seafood,Seafood,MR_l59qW3luE161L6_dPgQ,Restaurant Christine,4.5,110,$$,4819.974188037096,47.66876,-122.33183,2227 N 56th St,Moderado
+mexican,Mexican,dwD8ihtYun2VM2cZW37Bpw,Condesa,5.0,1,$$,2138.674356286957,47.624563,-122.30701,602 19th Ave E,Moderado
+comfortfood,Comfort Food,_3wrETt6P6f41qZUYCu76w,Gan Bei,4.3,134,$$,3210.522099047887,47.597685,-122.32413454405324,670 S Weller St,Moderado
+asianfusion,Asian Fusion,_3wrETt6P6f41qZUYCu76w,Gan Bei,4.3,134,$$,3210.522099047887,47.597685,-122.32413454405324,670 S Weller St,Moderado
+hkcafe,Hong Kong Style Cafe,_3wrETt6P6f41qZUYCu76w,Gan Bei,4.3,134,$$,3210.522099047887,47.597685,-122.32413454405324,670 S Weller St,Moderado
+moroccan,Moroccan,Dr9CxgdePozHGwU4beaYGQ,Itto's Tapas,4.4,454,$$$,7757.92196530785,47.5648,-122.38655,4160 California Ave SW,Costoso
+tapas,Tapas Bars,Dr9CxgdePozHGwU4beaYGQ,Itto's Tapas,4.4,454,$$$,7757.92196530785,47.5648,-122.38655,4160 California Ave SW,Costoso
+spanish,Spanish,Dr9CxgdePozHGwU4beaYGQ,Itto's Tapas,4.4,454,$$$,7757.92196530785,47.5648,-122.38655,4160 California Ave SW,Costoso
+sushi,Sushi Bars,XEqOo6QwMQigBwSaWAQ3TA,FOB Sushi Bar,4.5,473,$$,1354.371870400339,47.61431,-122.34244,2101 4th Ave,Moderado
+latin,Latin American,CKZChrAAy1HMDI-D3iAK-g,Lenox ,4.5,98,$$,1537.5847008229127,47.61510270061219,-122.34899282944777,2510 1st Ave,Moderado
+cuban,Cuban,CKZChrAAy1HMDI-D3iAK-g,Lenox ,4.5,98,$$,1537.5847008229127,47.61510270061219,-122.34899282944777,2510 1st Ave,Moderado
+puertorican,Puerto Rican,CKZChrAAy1HMDI-D3iAK-g,Lenox ,4.5,98,$$,1537.5847008229127,47.61510270061219,-122.34899282944777,2510 1st Ave,Moderado
+newamerican,New American,pHmG74puAbpCxD8aQRNDKg,The Carlile Room,4.0,562,$$,1352.1601193968388,47.613536,-122.33246,820 Pine St,Moderado
+bars,Bars,pHmG74puAbpCxD8aQRNDKg,The Carlile Room,4.0,562,$$,1352.1601193968388,47.613536,-122.33246,820 Pine St,Moderado
+burgers,Burgers,pHmG74puAbpCxD8aQRNDKg,The Carlile Room,4.0,562,$$,1352.1601193968388,47.613536,-122.33246,820 Pine St,Moderado
+mexican,Mexican,pzjQKP3PEkclhSD-mFn7jA,Tacos Chukis,4.5,2104,$,1201.0561440275706,47.620570445175,-122.321262359619,219 Broadway E,Económico
+chinese,Chinese,sEWUOkSW1KlN4E7psLGJMQ,Noodle/Bar,4.0,70,$$,519.1515526314384,47.622477,-122.3302537,422 Yale Ave N,Moderado
+noodles,Noodles,sEWUOkSW1KlN4E7psLGJMQ,Noodle/Bar,4.0,70,$$,519.1515526314384,47.622477,-122.3302537,422 Yale Ave N,Moderado
+bars,Bars,sEWUOkSW1KlN4E7psLGJMQ,Noodle/Bar,4.0,70,$$,519.1515526314384,47.622477,-122.3302537,422 Yale Ave N,Moderado
+korean,Korean,IsvlaFF0EPEhh3ahTuC4xg,Marination Ma Kai,4.1,1360,$$,5242.5232266877765,47.5895547295386,-122.380718663883,1660 Harbor Ave SW,Moderado
+hawaiian,Hawaiian,IsvlaFF0EPEhh3ahTuC4xg,Marination Ma Kai,4.1,1360,$$,5242.5232266877765,47.5895547295386,-122.380718663883,1660 Harbor Ave SW,Moderado
+asianfusion,Asian Fusion,IsvlaFF0EPEhh3ahTuC4xg,Marination Ma Kai,4.1,1360,$$,5242.5232266877765,47.5895547295386,-122.380718663883,1660 Harbor Ave SW,Moderado
+french,French,IFzC8hzQpKNfVuJh84p1sw,Copine,4.5,266,$$$$,6794.013306133974,47.6756981072063,-122.3872603,6460 24th Ave NW,Muy costoso
+japanese,Japanese,IFzC8hzQpKNfVuJh84p1sw,Copine,4.5,266,$$$$,6794.013306133974,47.6756981072063,-122.3872603,6460 24th Ave NW,Muy costoso
+cocktailbars,Cocktail Bars,IFzC8hzQpKNfVuJh84p1sw,Copine,4.5,266,$$$$,6794.013306133974,47.6756981072063,-122.3872603,6460 24th Ave NW,Muy costoso
+italian,Italian,kibB0UPXfZaMauCBsON3nw,Tavolàta Capitol Hill,4.0,531,$$,1505.9151259872087,47.613742,-122.325187,501 E Pike St,Moderado
+sandwiches,Sandwiches,EFP78Fp8jY2GWxSjyfQ_tA,Darkalino's,4.2,73,$$,2862.9842547462868,47.599854262114064,-122.33249813318253,300 Occidental Ave S,Moderado
+pastashops,Pasta Shops,EFP78Fp8jY2GWxSjyfQ_tA,Darkalino's,4.2,73,$$,2862.9842547462868,47.599854262114064,-122.33249813318253,300 Occidental Ave S,Moderado
+cafes,Cafes,EFP78Fp8jY2GWxSjyfQ_tA,Darkalino's,4.2,73,$$,2862.9842547462868,47.599854262114064,-122.33249813318253,300 Occidental Ave S,Moderado
+asianfusion,Asian Fusion,9E1mLNQz-uDnffwTeFL-tw,KAS,4.5,101,$$,1439.2186837131683,47.61262993250861,-122.3337964,717 Pine St,Moderado
+japanese,Japanese,9E1mLNQz-uDnffwTeFL-tw,KAS,4.5,101,$$,1439.2186837131683,47.61262993250861,-122.3337964,717 Pine St,Moderado
+poke,Poke,9E1mLNQz-uDnffwTeFL-tw,KAS,4.5,101,$$,1439.2186837131683,47.61262993250861,-122.3337964,717 Pine St,Moderado
+beergardens,Beer Gardens,NL5R9ta9czJ-GyjKpLwPdg,Queen Anne Beer Hall,3.9,710,$$,1890.2925372417744,47.620777130127,-122.359725952148,203 W Thomas St,Moderado
+comfortfood,Comfort Food,NL5R9ta9czJ-GyjKpLwPdg,Queen Anne Beer Hall,3.9,710,$$,1890.2925372417744,47.620777130127,-122.359725952148,203 W Thomas St,Moderado
+beerbar,Beer Bar,NL5R9ta9czJ-GyjKpLwPdg,Queen Anne Beer Hall,3.9,710,$$,1890.2925372417744,47.620777130127,-122.359725952148,203 W Thomas St,Moderado
+italian,Italian,t09uh3l12ykJApZXOa3RzA,Cafe Lago,3.8,339,$$,2944.941325217564,47.63973,-122.30226,2305 24th Ave E,Moderado
+pizza,Pizza,t09uh3l12ykJApZXOa3RzA,Cafe Lago,3.8,339,$$,2944.941325217564,47.63973,-122.30226,2305 24th Ave E,Moderado
+cocktailbars,Cocktail Bars,t09uh3l12ykJApZXOa3RzA,Cafe Lago,3.8,339,$$,2944.941325217564,47.63973,-122.30226,2305 24th Ave E,Moderado
